@@ -1,0 +1,187 @@
+==============================================================================
+n2o_cdr_offset.py  --  REPORT
+generated 2026-09-01T14:29:39
+==============================================================================
+
+STEP 0 -- carbon-cycle formulation (confirmed against installed FaIR 2.2.4 +
+          calibration v1.4.0 source, not assumed):
+  * FaIR 4-box impulse-response CO2 cycle (Leach 2021), IIRF-100 state-dependent
+    alpha(t) = g0*exp(iirf/g1); iirf = cc_r0 + cc_rU*(cum-airborne) + cc_rT*T
+    + cc_rA*airborne, capped at 100. g0=0.010178288 g1=11.41262243.
+  * partition [0.2173,0.224,0.2824,0.2763]; tau [inf,394.4,36.54,4.304] yr - shared.
+  * cc_r0/rU/rT/rA, cc_co2_concentration_1750 - per config (v1.4.0 param file).
+  * alpha(t) depends only on state through timebound t -> freezing to the ar6
+    reference trajectory is exact.
+  * CO2 ERF = meinshausen2020 (FaIR default). Startup self-check reproduces
+    f.forcing['CO2'] to <5e-4 W/m2 and the pulse-response dConcentration to <0.05 ppm.
+  * Offset target = TOTAL N2O-attributable forcing (forcing_total[ar6]-
+    forcing_total[cf], paired): N2O also forces via ozone + CH4 lifetime
+    (thornhill2021), +11-25% over the direct N2O ERF (measured from sweep output).
+
+------------------------------------------------------------------------------
+CATEGORY C3
+  C3 / ar6-vs-zero_N2O:
+    Gauss-Newton inversion wall time : 1073.8 s  (GN iters median 8, max 8)
+    concentration fit residual (ppm) : median 0.101  p95 0.632  max 3.443
+    Newton residual, C_target (W/m2): 2.22e-15
+    net-positive (wrong sign) removal steps: 0.01%
+    MAGNITUDE CHECK  cumulative removal / scenario cumulative CO2 emissions:
+        by 2100: 47%     by 2300: 97%
+    CDR REQUIREMENT (GtCO2, across all 179133 scenario x config columns):
+        cumulative by 2100 : median 261  [16-84 206..347]  [5-95 181..397]
+        cumulative by 2300 : median 611  [16-84 473..812]  [5-95 414..939]
+        peak annual rate   : median 4.90  [16-84 3.85..6.70]  [5-95 3.31..9.15]  GtCO2/yr
+  C3 / ar6-vs-ambitious_mitigation:
+    Gauss-Newton inversion wall time : 1073.8 s  (GN iters median 8, max 8)
+    concentration fit residual (ppm) : median 0.104  p95 0.647  max 3.465
+    Newton residual, C_target (W/m2): 2.66e-15
+    net-positive (wrong sign) removal steps: 0.97%
+    MAGNITUDE CHECK  cumulative removal / scenario cumulative CO2 emissions:
+        by 2100: 17%     by 2300: 42%
+    CDR REQUIREMENT (GtCO2, across all 179133 scenario x config columns):
+        cumulative by 2100 : median 95  [16-84 60..147]  [5-95 36..171]
+        cumulative by 2300 : median 272  [16-84 163..410]  [5-95 131..479]
+        peak annual rate   : median 2.05  [16-84 1.31..3.03]  [5-95 0.93..5.07]  GtCO2/yr
+
+------------------------------------------------------------------------------
+CATEGORY C1
+  C1 / ar6-vs-zero_N2O:
+    Gauss-Newton inversion wall time : 325.8 s  (GN iters median 8, max 8)
+    concentration fit residual (ppm) : median 0.100  p95 0.627  max 3.405
+    Newton residual, C_target (W/m2): 2.22e-15
+    net-positive (wrong sign) removal steps: 0.01%
+    MAGNITUDE CHECK  cumulative removal / scenario cumulative CO2 emissions:
+        by 2100: 183%     by 2300: 395%
+    CDR REQUIREMENT (GtCO2, across all 58029 scenario x config columns):
+        cumulative by 2100 : median 257  [16-84 199..344]  [5-95 173..389]
+        cumulative by 2300 : median 602  [16-84 452..817]  [5-95 382..934]
+        peak annual rate   : median 4.76  [16-84 3.64..6.41]  [5-95 3.13..9.00]  GtCO2/yr
+  C1 / ar6-vs-ambitious_mitigation:
+    Gauss-Newton inversion wall time : 325.8 s  (GN iters median 8, max 8)
+    concentration fit residual (ppm) : median 0.103  p95 0.641  max 3.423
+    Newton residual, C_target (W/m2): 1.78e-15
+    net-positive (wrong sign) removal steps: 2.79%
+    MAGNITUDE CHECK  cumulative removal / scenario cumulative CO2 emissions:
+        by 2100: 68%     by 2300: 166%
+    CDR REQUIREMENT (GtCO2, across all 58029 scenario x config columns):
+        cumulative by 2100 : median 88  [16-84 55..155]  [5-95 42..178]
+        cumulative by 2300 : median 270  [16-84 131..430]  [5-95 78..496]
+        peak annual rate   : median 2.09  [16-84 1.18..3.15]  [5-95 0.94..5.02]  GtCO2/yr
+
+------------------------------------------------------------------------------
+CATEGORY C6
+  C6 / ar6-vs-zero_N2O:
+    Gauss-Newton inversion wall time : 357.7 s  (GN iters median 8, max 8)
+    concentration fit residual (ppm) : median 0.104  p95 0.652  max 3.569
+    Newton residual, C_target (W/m2): 5.33e-15
+    net-positive (wrong sign) removal steps: 0.06%
+    MAGNITUDE CHECK  cumulative removal / scenario cumulative CO2 emissions:
+        by 2100: 12%     by 2300: 11%
+    CDR REQUIREMENT (GtCO2, across all 64757 scenario x config columns):
+        cumulative by 2100 : median 305  [16-84 252..379]  [5-95 220..439]
+        cumulative by 2300 : median 781  [16-84 607..1051]  [5-95 516..1307]
+        peak annual rate   : median 5.26  [16-84 4.26..7.04]  [5-95 3.75..9.36]  GtCO2/yr
+  C6 / ar6-vs-ambitious_mitigation:
+    Gauss-Newton inversion wall time : 357.7 s  (GN iters median 8, max 8)
+    concentration fit residual (ppm) : median 0.107  p95 0.674  max 3.589
+    Newton residual, C_target (W/m2): 5.33e-15
+    net-positive (wrong sign) removal steps: 0.57%
+    MAGNITUDE CHECK  cumulative removal / scenario cumulative CO2 emissions:
+        by 2100: 5%     by 2300: 5%
+    CDR REQUIREMENT (GtCO2, across all 64757 scenario x config columns):
+        cumulative by 2100 : median 135  [16-84 104..180]  [5-95 87..220]
+        cumulative by 2300 : median 395  [16-84 280..571]  [5-95 225..730]
+        peak annual rate   : median 2.60  [16-84 1.96..3.68]  [5-95 1.66..5.34]  GtCO2/yr
+
+------------------------------------------------------------------------------
+VALIDATION (forward real-FaIR: ar6 N2O + derived CDR, vs the counterfactual arm)
+  gate: median residual <= 12% of peak dF AND <= 0.03 W/m2;
+        temperature <= 15% of peak dT AND <= 25.0 mK
+  [gate]  scenario 'AIM_CGE_2.2_EN_NPi2020_900f'  (1 config(s))
+      forcing residual : median 0.0108 W/m2  (2.8% of peak) ; worst 0.0108
+      temp residual    : median 4.0 mK  (2.8% of peak) ; worst 4.0
+      alpha recon error: median max 0.2% (reconstructed vs FaIR truth)
+  [C3/zero_N2O]  scenario 'AIM_CGE_2.2_EN_NPi2020_900f'  (18 config(s))
+      forcing residual : median 0.0171 W/m2  (4.3% of peak) ; worst 0.0361
+      temp residual    : median 10.0 mK  (4.1% of peak) ; worst 42.5
+      alpha recon error: median max 0.6% (reconstructed vs FaIR truth)
+      residual frac by ECS proxy (low->high): 1.36K:3%, 2.02K:4%, 2.18K:4%, 2.31K:4%, 2.44K:3%, 2.54K:4%, 2.65K:4%, 2.76K:4%, 2.92K:5%, 3.07K:4%, 3.24K:5%, 3.40K:3%, 3.59K:4%, 3.80K:5%, 4.00K:5%, 4.26K:5%, 4.83K:4%, 7.20K:9%
+      tail check: low-ECS third 3.7%  vs  high-ECS third 5.6%  (GROWS toward high-ECS tail)
+  [C3/ambitious_mitigation]  scenario 'MESSAGEix-GLOBIOM_1.1_EN_NPi2020_1000f_DR1p'  (18 config(s))
+      forcing residual : median 0.0065 W/m2  (4.0% of peak) ; worst 0.0175
+      temp residual    : median 3.7 mK  (3.9% of peak) ; worst 21.5
+      alpha recon error: median max 0.6% (reconstructed vs FaIR truth)
+      residual frac by ECS proxy (low->high): 1.36K:3%, 2.02K:4%, 2.18K:4%, 2.31K:5%, 2.44K:3%, 2.54K:2%, 2.65K:5%, 2.76K:3%, 2.92K:8%, 3.07K:3%, 3.24K:4%, 3.40K:6%, 3.59K:2%, 3.80K:3%, 4.00K:5%, 4.26K:3%, 4.83K:10%, 7.20K:11%
+      tail check: low-ECS third 3.5%  vs  high-ECS third 5.9%  (GROWS toward high-ECS tail)
+  [C1/zero_N2O]  scenario 'IMAGE_3.2_SSP2_SPA1_19I_RE_LB'  (18 config(s))
+      forcing residual : median 0.0143 W/m2  (3.6% of peak) ; worst 0.0303
+      temp residual    : median 8.4 mK  (3.4% of peak) ; worst 36.2
+      alpha recon error: median max 0.6% (reconstructed vs FaIR truth)
+      residual frac by ECS proxy (low->high): 1.36K:2%, 2.02K:3%, 2.18K:3%, 2.31K:4%, 2.44K:3%, 2.54K:3%, 2.65K:4%, 2.76K:3%, 2.92K:4%, 3.07K:4%, 3.24K:4%, 3.40K:3%, 3.59K:3%, 3.80K:4%, 4.00K:5%, 4.26K:5%, 4.83K:4%, 7.20K:8%
+      tail check: low-ECS third 3.2%  vs  high-ECS third 4.8%  (GROWS toward high-ECS tail)
+  [C1/ambitious_mitigation]  scenario 'REMIND-MAgPIE_1.7-3.0_PEP_1p5C_red_eff'  (18 config(s))
+      forcing residual : median 0.0056 W/m2  (3.8% of peak) ; worst 0.0175
+      temp residual    : median 3.1 mK  (3.6% of peak) ; worst 16.4
+      alpha recon error: median max 0.6% (reconstructed vs FaIR truth)
+      residual frac by ECS proxy (low->high): 1.36K:3%, 2.02K:4%, 2.18K:4%, 2.31K:4%, 2.44K:3%, 2.54K:3%, 2.65K:4%, 2.76K:3%, 2.92K:6%, 3.07K:4%, 3.24K:5%, 3.40K:7%, 3.59K:3%, 3.80K:4%, 4.00K:5%, 4.26K:4%, 4.83K:12%, 7.20K:9%
+      tail check: low-ECS third 3.3%  vs  high-ECS third 5.9%  (GROWS toward high-ECS tail)
+  [C6/zero_N2O]  scenario 'MESSAGEix-GLOBIOM_1.1_EN_INDCi2100_COV_NDCp'  (18 config(s))
+      forcing residual : median 0.0222 W/m2  (5.0% of peak) ; worst 0.0552
+      temp residual    : median 11.9 mK  (4.8% of peak) ; worst 63.6
+      alpha recon error: median max 0.7% (reconstructed vs FaIR truth)
+      residual frac by ECS proxy (low->high): 1.36K:3%, 2.02K:5%, 2.18K:5%, 2.31K:9%, 2.44K:3%, 2.54K:5%, 2.65K:7%, 2.76K:4%, 2.92K:9%, 3.07K:5%, 3.24K:6%, 3.40K:2%, 3.59K:4%, 3.80K:4%, 4.00K:7%, 4.26K:6%, 4.83K:4%, 7.20K:15%
+      tail check: low-ECS third 5.1%  vs  high-ECS third 6.6%  (no strong tail growth)
+  [C6/ambitious_mitigation]  scenario 'MESSAGEix-GLOBIOM_1.1_EN_INDCi2030_3000_COV_NDCp'  (18 config(s))
+      forcing residual : median 0.0085 W/m2  (4.7% of peak) ; worst 0.0261
+      temp residual    : median 5.0 mK  (4.6% of peak) ; worst 32.0
+      alpha recon error: median max 0.6% (reconstructed vs FaIR truth)
+      residual frac by ECS proxy (low->high): 1.36K:3%, 2.02K:5%, 2.18K:5%, 2.31K:8%, 2.44K:2%, 2.54K:3%, 2.65K:6%, 2.76K:3%, 2.92K:11%, 3.07K:4%, 3.24K:5%, 3.40K:6%, 3.59K:2%, 3.80K:3%, 4.00K:6%, 4.26K:4%, 4.83K:10%, 7.20K:16%
+      tail check: low-ECS third 4.2%  vs  high-ECS third 6.7%  (GROWS toward high-ECS tail)
+
+GATE PASSED
+
+TIMINGS (s):
+  startup_selfcheck_s                      2.5
+  analytic_C3_s                         2147.5
+  gate_s                                  16.9
+  validate_C3_zero_N2O_s                   9.4
+  validate_C3_ambitious_mitigation_s       9.6
+  analytic_C1_s                          651.7
+  validate_C1_zero_N2O_s                   5.7
+  validate_C1_ambitious_mitigation_s       5.3
+  analytic_C6_s                          715.4
+  validate_C6_zero_N2O_s                   6.3
+  validate_C6_ambitious_mitigation_s       5.8
+  total_s                               3618.7
+
+OUTPUT FILES:
+  raw_output/n2o_cdr_offset_C3_zero_N2O_removal.npz
+  raw_output/n2o_cdr_offset_C3_ambitious_mitigation_removal.npz
+  raw_output/n2o_cdr_offset_C1_zero_N2O_removal.npz
+  raw_output/n2o_cdr_offset_C1_ambitious_mitigation_removal.npz
+  raw_output/n2o_cdr_offset_C6_zero_N2O_removal.npz
+  raw_output/n2o_cdr_offset_C6_ambitious_mitigation_removal.npz
+  /Users/laurenmoody/PycharmProjects/PythonProject/outputs/n2o_cdr_offset_summary.json
+
+CONTRADICTIONS / DEVIATIONS FROM THE BRIEF (reported plainly):
+  1. Offset target switched from direct dF_N2O to total dF_total (user-approved):
+     N2O's ozone + CH4-lifetime forcing add 11-25%; only dF_total makes the CDR
+     arm's total forcing/temperature match the counterfactual, which the
+     validation compares against.
+  2. 'Freeze alpha' replaced by Gauss-Newton on the EXACT nonlinear carbon
+     cycle. A single frozen-alpha solve has a systematic ~15-20% bias (verified
+     against FaIR) because the carbon-cycle gain d alpha / d(airborne, cumulative)
+     is a first-order effect, not negligible -- for C3 and C6, not just C1. The
+     inversion instead iterates: exact per-step nonlinear forward (reproduces
+     f.concentration['CO2'] to ~1e-13 ppm) + the frozen-alpha response as the
+     Jacobian. Still no FaIR calls in the inversion. Removal is expanded on a
+     5-yr piecewise-linear knot basis (its own regularisation) with a light
+     2nd-difference penalty.
+  3. alpha's temperature term uses the arm's saved 1850-1900 anomaly, not the
+     raw (vs-1750) temperature. Measured against FaIR's true alpha_lifetime in
+     every validation pass: 0.6-0.7% median error -- negligible (the pessimistic
+     pre-run estimate was ~2%).
+  4. C1: the magnitude check shows removal at 68-395% of the scenario's own
+     remaining CO2 budget, so C1's forward-FaIR residual (not the analytic fit)
+     is decisive. It came out as good as C3/C6 (3.4-3.8% median) because the GN
+     inversion uses the exact nonlinear carbon cycle -- so the C1 numbers stand.

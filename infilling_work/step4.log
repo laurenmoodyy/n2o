@@ -1,0 +1,89 @@
+=== (1) ENVELOPE / SANITY ===
+infilled (species,scenario) rows checked: 1418
+
+out-of-envelope vs OWN CATEGORY (any decade):
+species
+Emissions|CO2|AFOLU                              3
+Emissions|CO2|Energy and Industrial Processes    7
+Emissions|N2O|AFOLU                              5
+
+out-of-envelope vs ALL retained (any decade):
+Series([], )
+
+discontinuity flags:
+Series([], )
+
+negative-clipped:
+Empty DataFrame
+Columns: [size, sum]
+Index: []
+
+=== distribution: infilled vs retained  (median [p5, p95]) ===
+  Emissions|BC
+    2030: retained n= 845     5.75 [    4.09,    8.80]   infilled n=211     5.72 [    5.32,    5.83]
+    2050: retained n= 845     3.65 [    1.18,    6.01]   infilled n=211     3.60 [    3.45,    4.27]
+    2100: retained n= 845     1.95 [    0.46,    3.30]   infilled n=211     1.76 [    1.64,    2.65]
+  Emissions|OC
+    2030: retained n= 845    26.27 [    9.09,   35.53]   infilled n=194    26.39 [   25.22,   27.46]
+    2050: retained n= 845    19.79 [    4.69,   30.14]   infilled n=194    19.44 [   19.01,   20.74]
+    2100: retained n= 845    11.57 [    2.37,   20.28]   infilled n=194    10.81 [   10.58,   15.42]
+  Emissions|NOx
+    2030: retained n= 845   101.30 [   74.33,  126.32]   infilled n=194   102.89 [   93.03,  106.52]
+    2050: retained n= 845    59.41 [   39.85,  110.01]   infilled n=194    59.85 [   53.42,   82.06]
+    2100: retained n= 845    44.02 [   27.08,   74.19]   infilled n=194    43.45 [   42.13,   62.72]
+  Emissions|CO
+    2030: retained n= 845   732.63 [  568.33,  867.01]   infilled n=204   736.14 [  693.81,  754.23]
+    2050: retained n= 845   469.75 [  276.37,  691.38]   infilled n=204   478.37 [  446.79,  568.56]
+    2100: retained n= 845   319.55 [  176.67,  479.78]   infilled n=204   309.17 [  300.22,  405.74]
+  Emissions|VOC
+    2030: retained n= 845   137.59 [  108.85,  187.74]   infilled n=204   141.13 [  133.09,  148.57]
+    2050: retained n= 845   104.64 [   69.80,  163.36]   infilled n=204   108.10 [   96.53,  132.77]
+    2100: retained n= 845    73.25 [   49.65,  121.01]   infilled n=204    73.57 [   72.38,   88.34]
+  Emissions|CH4|AFOLU
+    2030: retained n= 845   151.58 [  116.69,  222.98]   infilled n=185   151.67 [  138.11,  192.02]
+    2050: retained n= 845   137.25 [   79.82,  234.81]   infilled n=185   135.79 [  106.17,  200.97]
+    2100: retained n= 845   109.04 [   56.56,  223.22]   infilled n=185   105.62 [   81.91,  191.00]
+  Emissions|N2O|AFOLU
+    2030: retained n= 845  7821.81 [ 6313.28,10894.43]   infilled n=185  8067.14 [ 6723.28,10136.57]
+    2050: retained n= 845  7470.81 [ 4777.85,12132.92]   infilled n=185  7359.88 [ 5262.81,10159.24]
+    2100: retained n= 845  6819.34 [ 4415.39,11773.30]   infilled n=185  5943.65 [ 5014.06, 9535.19]
+  Emissions|CO2|AFOLU
+    2030: retained n= 845  2037.99 [-1285.93, 4975.86]   infilled n= 15  3377.89 [  272.13, 3377.89]
+    2050: retained n= 845  -539.32 [-3703.86, 3402.76]   infilled n= 15   580.77 [-2328.45,  580.77]
+    2100: retained n= 845 -2408.28 [-5855.46,  459.18]   infilled n= 15 -1972.67 [-2651.87,-1706.94]
+  Emissions|CO2|Energy and Industrial Processes
+    2030: retained n= 845 34856.38 [21427.30,45495.71]   infilled n= 26 36221.51 [17377.49,42961.46]
+    2050: retained n= 845 19811.43 [ 2869.72,53643.28]   infilled n= 26 19416.62 [ 4190.38,53446.29]
+    2100: retained n= 845  2173.57 [-9478.86,70954.37]   infilled n= 26  5907.35 [ 2802.21,92481.98]
+
+=== (2) N2O AMBITION METRIC  (lower = more ambition; trapz N2O(t)/N2O(2026.5) over 2026.5-2100.5) ===
+floor-excluded: retained 9, recovered 0
+  retained   n= 836  median=65.64  mean=66.96  p10=55.57  p25=59.17  p75=72.93  p90=82.29
+  recovered  n= 357  median=60.82  mean=63.61  p10=49.53  p25=52.44  p75=74.42  p90=82.37
+
+  by category (median metric):
+group     recovered  retained
+category                     
+C1            59.00     62.59
+C2            57.34     57.92
+C3            55.71     62.80
+C4            59.75     60.48
+C5            60.16     64.11
+C6            56.53     70.23
+C7            83.57     82.30
+C8            74.43     84.37
+
+  n per category:
+group     recovered  retained
+category                     
+C1               28        69
+C2               38        94
+C3               98       213
+C4               61        97
+C5               57       155
+C6               20        77
+C7               50       107
+C8                5        24
+
+  Mann-Whitney U (retained vs recovered): p = 0.0000  (medians 65.64 vs 60.82)
+  Mann-Whitney U on N2O(2100)/N2O(2026.5): p = 0.0003  (medians 0.778 vs 0.723)

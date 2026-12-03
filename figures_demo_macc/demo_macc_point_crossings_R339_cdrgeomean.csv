@@ -1,0 +1,45 @@
+cdr,summary,cdr_usd_per_tCO2,cdr_usd_per_tN2O,measure,panel,cost_low_usd_per_tN2O,cost_high_usd_per_tN2O,result,R_tCO2_per_tN2O
+DACCS (current),geomean,1000.0,339000,Wastewater - process optimisation [Winiwarter 2018 (free co-benefit)],curve,0.0,0.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Wastewater - process optimisation [UNEP/FAO 2024],curve,5500.0,5500.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,"Adipic + nitric acid abatement (4 measures, combined)",curve,66.0,1311.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Anaesthetic - reduced application,cost-only,0.0,0.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Anaesthetic - replace with Xe,cost-only,557000.0,3081000.0,removal cheaper,339.0
+DACCS (current),geomean,1000.0,339000,EEF - nitrification inhibitor only,cost-only,16700.0,33100.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Enhanced-efficiency fertilisers - overall,cost-only,16700.0,33100.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Farmed organic soils - abandonment,cost-only,57000.0,57000.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Fluidised bed combustion - modifications,cost-only,5245.0,5245.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Grazing cattle - nitrification inhibitors,cost-only,97700.0,97700.0,abatement cheaper,339.0
+DACCS (current),geomean,1000.0,339000,Precision farming - full N-efficiency optimisation,cost-only,254000.0,524500.0,straddles,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Wastewater - process optimisation [Winiwarter 2018 (free co-benefit)],curve,0.0,0.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Wastewater - process optimisation [UNEP/FAO 2024],curve,5500.0,5500.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,"Adipic + nitric acid abatement (4 measures, combined)",curve,66.0,1311.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Anaesthetic - reduced application,cost-only,0.0,0.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Anaesthetic - replace with Xe,cost-only,557000.0,3081000.0,removal cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,EEF - nitrification inhibitor only,cost-only,16700.0,33100.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Enhanced-efficiency fertilisers - overall,cost-only,16700.0,33100.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Farmed organic soils - abandonment,cost-only,57000.0,57000.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Fluidised bed combustion - modifications,cost-only,5245.0,5245.0,abatement cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Grazing cattle - nitrification inhibitors,cost-only,97700.0,97700.0,removal cheaper,339.0
+"DACCS (at scale, future)",geomean,244.9,83038,Precision farming - full N-efficiency optimisation,cost-only,254000.0,524500.0,removal cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Wastewater - process optimisation [Winiwarter 2018 (free co-benefit)],curve,0.0,0.0,abatement cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Wastewater - process optimisation [UNEP/FAO 2024],curve,5500.0,5500.0,abatement cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,"Adipic + nitric acid abatement (4 measures, combined)",curve,66.0,1311.0,abatement cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Anaesthetic - reduced application,cost-only,0.0,0.0,abatement cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Anaesthetic - replace with Xe,cost-only,557000.0,3081000.0,removal cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,EEF - nitrification inhibitor only,cost-only,16700.0,33100.0,straddles,339.0
+BECCS (IPCC),geomean,77.5,26259,Enhanced-efficiency fertilisers - overall,cost-only,16700.0,33100.0,straddles,339.0
+BECCS (IPCC),geomean,77.5,26259,Farmed organic soils - abandonment,cost-only,57000.0,57000.0,removal cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Fluidised bed combustion - modifications,cost-only,5245.0,5245.0,abatement cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Grazing cattle - nitrification inhibitors,cost-only,97700.0,97700.0,removal cheaper,339.0
+BECCS (IPCC),geomean,77.5,26259,Precision farming - full N-efficiency optimisation,cost-only,254000.0,524500.0,removal cheaper,339.0
+Biochar,geomean,158.7,53815,Wastewater - process optimisation [Winiwarter 2018 (free co-benefit)],curve,0.0,0.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,Wastewater - process optimisation [UNEP/FAO 2024],curve,5500.0,5500.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,"Adipic + nitric acid abatement (4 measures, combined)",curve,66.0,1311.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,Anaesthetic - reduced application,cost-only,0.0,0.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,Anaesthetic - replace with Xe,cost-only,557000.0,3081000.0,removal cheaper,339.0
+Biochar,geomean,158.7,53815,EEF - nitrification inhibitor only,cost-only,16700.0,33100.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,Enhanced-efficiency fertilisers - overall,cost-only,16700.0,33100.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,Farmed organic soils - abandonment,cost-only,57000.0,57000.0,removal cheaper,339.0
+Biochar,geomean,158.7,53815,Fluidised bed combustion - modifications,cost-only,5245.0,5245.0,abatement cheaper,339.0
+Biochar,geomean,158.7,53815,Grazing cattle - nitrification inhibitors,cost-only,97700.0,97700.0,removal cheaper,339.0
+Biochar,geomean,158.7,53815,Precision farming - full N-efficiency optimisation,cost-only,254000.0,524500.0,removal cheaper,339.0

@@ -1,0 +1,28 @@
+after (pinned): 33 reached-net-zero scenarios solved
+before (unpinned): 33 reached-net-zero scenarios solved
+
+==============================================================================
+EARLY TRAJECTORY at t0..t0+10yr, category C1, config-median removal (GtCO2/yr)
+==============================================================================
+
+  REMIND-MAgPIE_2.1-4.2_SusDev_SDP_PkBudg1000  (t0=2089.5, category-median Q3 rank: low)
+    year:               2089.5   2090.5   2091.5   2092.5   2093.5   2094.5   2095.5   2096.5   2097.5   2098.5   2099.5
+    before (unpinned):   1.224    1.310    1.392    1.477    1.566    1.717    1.718    1.706    1.687    1.685    1.684
+    after  (pinned):     0.000    0.368    0.737    1.105    1.473    1.841    1.779    1.723    1.665    1.612    1.560
+
+  MESSAGE-GLOBIOM_1.0_ADVANCE_2020_1.5C_2100  (t0=2066.5, category-median Q3 rank: median)
+    year:               2066.5   2067.5   2068.5   2069.5   2070.5   2071.5   2072.5   2073.5   2074.5   2075.5   2076.5
+    before (unpinned):   2.056    2.168    2.282    2.396    2.512    2.722    2.718    2.711    2.698    2.706    2.719
+    after  (pinned):     0.000    0.604    1.208    1.813    2.417    3.021    2.917    2.804    2.695    2.580    2.475
+
+  REMIND-MAgPIE_2.1-4.3_DeepElec_SSP2_def_Budg900  (t0=2072.5, category-median Q3 rank: high)
+    year:               2072.5   2073.5   2074.5   2075.5   2076.5   2077.5   2078.5   2079.5   2080.5   2081.5   2082.5
+    before (unpinned):   4.219    4.373    4.579    4.797    5.016    5.309    5.301    5.295    5.288    5.305    5.310
+    after  (pinned):     0.000    1.180    2.360    3.540    4.720    5.900    5.698    5.488    5.279    5.071    4.859
+
+==============================================================================
+PLATEAU (Q3 @2100) FOR THESE SAME SCENARIOS
+==============================================================================
+  REMIND-MAgPIE_2.1-4.2_SusDev_SDP_PkBudg1000: before=1.6877  after=1.6393  delta=-0.0485 (-2.87%)
+  MESSAGE-GLOBIOM_1.0_ADVANCE_2020_1.5C_2100: before=2.7450  after=2.7647  delta=+0.0197 (+0.72%)
+  REMIND-MAgPIE_2.1-4.3_DeepElec_SSP2_def_Budg900: before=5.0426  after=5.0445  delta=+0.0020 (+0.04%)

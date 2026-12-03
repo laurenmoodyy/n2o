@@ -1,0 +1,2173 @@
+Model,Scenario,variable,method,clipped
+EPPA 6,2CNow_Gradual,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,2CNow_Gradual,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,2CNow_Gradual,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,2CNow_Gradual,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,2CNow_Gradual,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,2CNow_Gradual,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+EPPA 6,Paris1.5C_OptTax,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,Paris1.5C_OptTax,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,Paris1.5C_OptTax,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,Paris1.5C_OptTax,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,Paris1.5C_OptTax,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,Paris1.5C_OptTax,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_Gradual,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_Gradual,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_Gradual,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_Gradual,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_Gradual,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_Gradual,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_OptTax,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_OptTax,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_OptTax,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_OptTax,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_OptTax,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,Paris2C_OptTax,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+EPPA 6,ParisFlat,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,ParisFlat,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,ParisFlat,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,ParisFlat,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,ParisFlat,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,ParisFlat,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+EPPA 6,ParisForever,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,ParisForever,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,ParisForever,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,ParisForever,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,ParisForever,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,ParisForever,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+EPPA 6,Ref,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+EPPA 6,Ref,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+EPPA 6,Ref,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+EPPA 6,Ref,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+EPPA 6,Ref,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+EPPA 6,Ref,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 4.2,SSP3-Baseline,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GCAM 4.2,SSP3-Baseline,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GCAM 4.2,SSP3-Baseline,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GCAM 4.2,SSP3-Baseline,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GCAM 4.2,SSP3-Baseline,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GCAM 4.2,SSP3-Baseline,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 5.3,NGFS2_Below 2°C,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 5.3,NGFS2_Current Policies,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 5.3,NGFS2_Delayed Transition,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 5.3,NGFS2_Divergent Net Zero Policies,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 5.3,NGFS2_Nationally Determined Contributions (NDCs),Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GCAM 5.3,NGFS2_Net-Zero 2050,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_1800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2030_800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_INDCi2100_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1000f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_1800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_600f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2020_800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+GEM-E3_V2021,EN_NPi2100_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM 1.0,LowEnergyDemand_1.3_IPCC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM 1.0,LowEnergyDemand_1.3_IPCC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM 1.0,LowEnergyDemand_1.3_IPCC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM 1.0,LowEnergyDemand_1.3_IPCC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM 1.0,LowEnergyDemand_1.3_IPCC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM 1.0,LowEnergyDemand_1.3_IPCC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_550,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_550,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_550,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_550,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_550,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_550,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_max_GDP,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_max_GDP,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_max_GDP,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_max_GDP,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_max_GDP,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_max_GDP,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_min_GDP,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_min_GDP,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_min_GDP,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_min_GDP,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_min_GDP,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_GreenPush_min_GDP,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_550,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_550,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_550,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_550,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_550,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_NoPolicyNoCOVID_550,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_550,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_550,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_550,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_550,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_550,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_Restore_550,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_550,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_550,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_550,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_550,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_550,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_550,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_max_GDP,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_max_GDP,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_max_GDP,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_max_GDP,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_max_GDP,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_max_GDP,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_min_GDP,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_min_GDP,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_min_GDP,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_min_GDP,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_min_GDP,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SelfReliance_min_GDP,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_550,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_550,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_550,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_550,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_550,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+MESSAGEix-GLOBIOM_1.2,COV_SmartUse_550,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1200f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_1800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_2500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_3000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_300f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_300f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_300f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_300f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_300f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_300f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_700f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_700f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_700f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_700f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_700f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_700f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2030_900f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_INDCi2100_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1000f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1200f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_1800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_2500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_3000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_300f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_300f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_300f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_300f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_300f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_300f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_600f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_700f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2020_900f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES ENGAGE,EN_NPi2100_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2020,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2020,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2020,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2020,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2020,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2020,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2030,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2030,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2030,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2030,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2030,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_2Deg2030,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_BAU,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_BAU,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_BAU,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_BAU,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_BAU,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_BAU,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge_notax,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge_notax,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge_notax,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge_notax,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge_notax,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_Bridge_notax,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_CurPol,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_CurPol,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_CurPol,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_CurPol,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_CurPol,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_CurPol,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP_notax,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP_notax,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP_notax,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP_notax,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP_notax,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_GPP_notax,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDC_2050convergence,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDC_2050convergence,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDC_2050convergence,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDC_2050convergence,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDC_2050convergence,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDC_2050convergence,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDCplus,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDCplus,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDCplus,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDCplus,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDCplus,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+POLES GECO2019,CO_NDCplus,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_1p5,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_1p5,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_1p5,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_1p5,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_1p5,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_1p5,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_2C,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_2C,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_2C,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_2C,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_2C,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_GDPgrowth_2C,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_1p5,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_1p5,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_1p5,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_1p5,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_1p5,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_1p5,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_2C,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_2C,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_2C,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_2C,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_2C,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_HotellingConst_2C,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_1p5,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_1p5,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_1p5,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_1p5,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_1p5,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_1p5,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_2C,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_2C,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_2C,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_2C,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_2C,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_Linear_2C,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_NPI,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_NPI,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_NPI,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_NPI,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_NPI,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_NPI,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_1p5,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_1p5,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_1p5,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_1p5,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_1p5,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_1p5,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_2C,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_2C,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_2C,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_2C,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_2C,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,CEMICS_opt_2C,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP1_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP1_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP1_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP1_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP1_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP1_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP5_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP5_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP5_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP5_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP5_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkLR15_SSP5_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP1_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP1_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP1_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP1_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP1_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP1_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP5_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP5_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP5_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP5_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP5_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_Base_brkSR15_SSP5_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkLR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkLR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkLR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkLR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkLR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkLR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkSR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkSR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkSR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkSR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkSR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CBA_brkSR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkLR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkLR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkLR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkLR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkLR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkLR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkSR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkSR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkSR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkSR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkSR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_CEA_brkSR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP1_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP1_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP1_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP1_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP1_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP1_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP5_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP5_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP5_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP5_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP5_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkLR15_SSP5_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP1_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP1_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP1_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP1_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP1_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP1_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP5_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP5_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP5_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP5_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP5_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_LTC_brkSR15_SSP5_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkLR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkLR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkLR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkLR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkLR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkLR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkSR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkSR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkSR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkSR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkSR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NDC_brkSR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP1_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP1_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP1_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP1_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP1_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP1_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP5_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP5_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP5_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP5_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP5_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkLR15_SSP5_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP1_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP1_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP1_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP1_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP1_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP1_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP2_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP2_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP2_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP2_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP2_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP2_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP5_P50,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP5_P50,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP5_P50,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP5_P50,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP5_P50,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,LeastTotalCost_NPi_brkSR15_SSP5_P50,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-Base,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-Base,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-Base,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-Base,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-Base,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-Base,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1300,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1300,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1300,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1300,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1300,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg1300,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP1-PkBudg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-Base,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-Base,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-Base,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-Base,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-Base,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-Base,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1300,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1300,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1300,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1300,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1300,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg1300,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP2-PkBudg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-Base,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-Base,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-Base,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-Base,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-Base,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-Base,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1300,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1300,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1300,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1300,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1300,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg1300,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,R2p1_SSP5-PkBudg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-bioH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-bioH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-bioH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-bioH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-bioH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-bioH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-ccsH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-ccsH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-ccsH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-ccsH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-ccsH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-ccsH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-coalH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-coalH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-coalH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-coalH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-coalH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-coalH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-elh2H,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-elh2H,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-elh2H,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-elh2H,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-elh2H,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-elh2H,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-gasH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-gasH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-gasH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-gasH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-gasH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-gasH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-nucH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-nucH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-nucH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-nucH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-nucH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-nucH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-oilH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-oilH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-oilH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-oilH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-oilH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-oilH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-spvH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-spvH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-spvH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-spvH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-spvH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-spvH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-windH,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-windH,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-windH,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-windH,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-windH,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND 2.1,TechCost-SSP2-B1100-windH,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Base,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Base,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Base,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Base,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Base,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Base,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600-EG,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600-EG,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600-EG,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600-EG,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600-EG,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-Budg600-EG,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-EG,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-EG,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-EG,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-EG,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-EG,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Buildings 2.0,BEG-EG,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_1600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDC2030i_400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDCi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDCi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDCi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDCi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDCi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_INDCi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_1600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NPi2020_400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NoPolicy,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NoPolicy,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NoPolicy,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NoPolicy,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NoPolicy,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CD-LINKS_NoPolicy,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2020,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2020,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2020,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2020,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2020,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2020,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2030,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2030,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2030,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2030,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2030,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_2Deg2030,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_BAU,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_BAU,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_BAU,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_BAU,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_BAU,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_BAU,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_Bridge,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_Bridge,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_Bridge,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_Bridge,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_Bridge,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_Bridge,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_CurPol,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_CurPol,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_CurPol,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_CurPol,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_CurPol,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_CurPol,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_GPP,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_GPP,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_GPP,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_GPP,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_GPP,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_GPP,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_NDCplus,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_NDCplus,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_NDCplus,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_NDCplus,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_NDCplus,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,CO_NDCplus,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_eff,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_eff,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_eff,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_eff,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_eff,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_eff,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_goodpractice,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_goodpractice,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_goodpractice,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_goodpractice,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_goodpractice,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_goodpractice,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_netzero,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_netzero,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_netzero,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_netzero,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_netzero,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_full_netzero,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_red_eff,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_red_eff,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_red_eff,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_red_eff,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_red_eff,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_1p5C_red_eff,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_eff,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_eff,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_eff,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_eff,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_eff,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_eff,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_goodpractice,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_goodpractice,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_goodpractice,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_goodpractice,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_goodpractice,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_goodpractice,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_netzero,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_netzero,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_netzero,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_netzero,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_netzero,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_full_netzero,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_eff,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_eff,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_eff,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_eff,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_eff,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_eff,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_goodpractice,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_goodpractice,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_goodpractice,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_goodpractice,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_goodpractice,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_goodpractice,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_netzero,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_netzero,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_netzero,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_netzero,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_netzero,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_2C_red_netzero,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NoPolicy,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NoPolicy,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NoPolicy,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NoPolicy,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NoPolicy,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_NoPolicy,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_goodpractice,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_goodpractice,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_goodpractice,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_goodpractice,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_goodpractice,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_goodpractice,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_netzero,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_netzero,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_netzero,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_netzero,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_netzero,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 1.7-3.0,PEP_netzero,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_hybrid_def,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_hybrid_def,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_hybrid_def,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_hybrid_def,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_hybrid_def,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_hybrid_def,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_no-transfer_def,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_no-transfer_def,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_no-transfer_def,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_no-transfer_def,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_no-transfer_def,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_no-transfer_def,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_uniform-pricing_def,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_uniform-pricing_def,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_uniform-pricing_def,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_uniform-pricing_def,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_uniform-pricing_def,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_1300Gt_uniform-pricing_def,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_No-policy_baseline,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_No-policy_baseline,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_No-policy_baseline,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_No-policy_baseline,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_No-policy_baseline,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.0-4.1,Diff_No-policy_baseline,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-fullCDR,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-fullCDR,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-fullCDR,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-fullCDR,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-fullCDR,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-fullCDR,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-minCDR,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-minCDR,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-minCDR,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-minCDR,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-minCDR,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-1p5C-minCDR,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-Npi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-Npi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-Npi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-Npi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-Npi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP1-Npi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-fullCDR,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-fullCDR,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-fullCDR,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-fullCDR,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-fullCDR,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-fullCDR,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-minCDR,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-minCDR,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-minCDR,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-minCDR,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-minCDR,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-1p5C-minCDR,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-fullCDR,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-fullCDR,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-fullCDR,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-fullCDR,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-fullCDR,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-fullCDR,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-minCDR,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-minCDR,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-minCDR,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-minCDR,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-minCDR,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-2C-minCDR,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-Npi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-Npi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-Npi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-Npi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-Npi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,CEMICS_SSP2-Npi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1000f_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1200f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_1800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_2500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_3000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_300f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_300f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_300f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_300f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_300f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_300f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_600f_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_700f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2030_900f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_COV_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_NDCp,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_NDCp,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_NDCp,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_NDCp,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_NDCp,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_INDCi2100_NDCp,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1000f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1200f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_1800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_200f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_200f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_200f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_200f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_200f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_200f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_2500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_3000f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_300f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_300f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_300f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_300f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_300f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_300f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_400f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_500f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_600f_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_700f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_800f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900f,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900f,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900f,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900f,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900f,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2020_900f,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100_COV,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100_COV,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100_COV,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100_COV,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100_COV,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NPi2100_COV,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NoPolicy,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NoPolicy,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NoPolicy,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NoPolicy,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NoPolicy,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,EN_NoPolicy,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-PkBudg1000,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-PkBudg1000,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-PkBudg1000,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-PkBudg1000,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-PkBudg1000,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SDP-PkBudg1000,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-PkBudg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-PkBudg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-PkBudg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-PkBudg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-PkBudg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP1-PkBudg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NDC,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NDC,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NDC,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NDC,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NDC,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NDC,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NPi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NPi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NPi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NPi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NPi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-NPi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-PkBudg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-PkBudg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-PkBudg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-PkBudg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-PkBudg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.2,SusDev_SSP2-PkBudg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1300,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1300,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1300,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1300,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1300,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg1300,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_ HighRE_Budg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Base,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Base,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Base,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Base,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Base,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Base,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Npi,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Npi,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Npi,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Npi,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Npi,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_Npi,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1100,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1100,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1100,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1100,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1100,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1100,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1300,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1300,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1300,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1300,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1300,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg1300,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg900,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg900,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg900,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg900,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg900,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-MAgPIE 2.1-4.3,DeepElec_SSP2_def_Budg900,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv-LowD,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv-LowD,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv-LowD,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv-LowD,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv-LowD,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_Conv-LowD,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ConvSyn,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ConvSyn,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ConvSyn,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ConvSyn,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ConvSyn,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ConvSyn,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush-LowD,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush-LowD,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush-LowD,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush-LowD,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush-LowD,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_ElecPush-LowD,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_H2Push,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_H2Push,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_H2Push,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_H2Push,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_H2Push,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_Budg1100_H2Push,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NDC_Conv,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NDC_Conv,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NDC_Conv,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NDC_Conv,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NDC_Conv,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NDC_Conv,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NPi_Conv,Emissions|HFC|HFC125,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NPi_Conv,Emissions|HFC|HFC134a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NPi_Conv,Emissions|HFC|HFC143a,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NPi_Conv,Emissions|HFC|HFC227ea,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NPi_Conv,Emissions|HFC|HFC32,qrw_hfc_agg_led,0
+REMIND-Transport 2.1,Transport_NPi_Conv,Emissions|HFC|HFC43-10,qrw_hfc_agg_led,0

@@ -1,0 +1,1181 @@
+building raw-reported infiller database ...
+  raw infiller DB: 1202 series, 1202 scenarios
+    Emissions|CO2                                    1202
+    Emissions|BC                                     991
+    Emissions|OC                                     1008
+    Emissions|Sulfur                                 1202
+    Emissions|NOx                                    1008
+    Emissions|CO                                     998
+    Emissions|VOC                                    998
+    Emissions|CH4                                    1202
+    Emissions|N2O                                    1202
+    Emissions|CO2|AFOLU                              1187
+    Emissions|CO2|Energy and Industrial Processes    1176
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  10%|█         | 1/10 [00:00<00:01,  7.43it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  30%|███       | 3/10 [00:00<00:00, 10.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  50%|█████     | 5/10 [00:00<00:00, 11.37it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  70%|███████   | 7/10 [00:00<00:00, 11.63it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  90%|█████████ | 9/10 [00:00<00:00, 11.71it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.35it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.63it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.40it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.25it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.13it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.23it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.67it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.67it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.76it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.48it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.40it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.50it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.33it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.30it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.45it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.27it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.19it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.67it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.45it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.25it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.28it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.99it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.96it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.06it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.30it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.25it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.01it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.80it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.98it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.38it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.32it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.29it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.12it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.99it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.10it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.32it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.19it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.27it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 10.86it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.21it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.44it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.61it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.42it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.58it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.37it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.23it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.34it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.69it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.51it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.51it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.34it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.22it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.33it/s]
+  10/54 (11s)
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.34it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.38it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.40it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.23it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.15it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.23it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.54it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.48it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.48it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 10.96it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.30it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.57it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.31it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.08it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.13it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.97it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.88it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.97it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.57it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.43it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.43it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.22it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.12it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.23it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.17it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.43it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.17it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.24it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.20it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.11it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 10.81it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.22it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.45it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.43it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.59it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.32it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.32it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.11it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.02it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.13it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.15it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.30it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.24it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.24it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.25it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.46it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.56it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.29it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.36it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.50it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 10.61it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.65it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.72it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.59it/s]
+  20/54 (22s)
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.55it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.25it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.26it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.18it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.06it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.15it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.37it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.36it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.45it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.22it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.10it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.21it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.50it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.29it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.42it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.20it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.07it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.18it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00,  9.72it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 10.97it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.76it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.89it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.93it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.64it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.56it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.42it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.54it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.39it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.20it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.32it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.46it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.25it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.43it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.20it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.08it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.18it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.07it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.97it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.03it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.94it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 10.91it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.37it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 11.82it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.99it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.13it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.98it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.88it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.93it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.29it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.22it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.31it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.06it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.03it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.11it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.43it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.39it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.25it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.96it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.78it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.96it/s]
+  30/54 (32s)
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.15it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.08it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.23it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.06it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 10.91it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.42it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.27it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.09it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.26it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.08it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.01it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.08it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.39it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.48it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.38it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.17it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.27it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.59it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.35it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.31it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.29it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.18it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.25it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.11it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.68it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 10.56it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.03it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.29it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.23it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.20it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.56it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.69it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.45it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.51it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.57it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 11.96it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.42it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.53it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.55it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.64it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.61it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  10%|█         | 1/10 [00:00<00:00,  9.75it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  30%|███       | 3/10 [00:00<00:00, 11.16it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  50%|█████     | 5/10 [00:00<00:00, 11.73it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  70%|███████   | 7/10 [00:00<00:00, 11.75it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  90%|█████████ | 9/10 [00:00<00:00, 11.53it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.51it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 11.74it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 10.29it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.20it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.40it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.43it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.29it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.74it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.36it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.42it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.11it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.05it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.18it/s]
+  40/54 (43s)
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.17it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.04it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.78it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.54it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.45it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.60it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.08it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.62it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.87it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.83it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.81it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.82it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00,  9.42it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 10.93it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.52it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.64it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.73it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.43it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 11.34it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.12it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.41it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.31it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.18it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.23it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 11.68it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.48it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.45it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.35it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.41it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.55it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.13it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.37it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.06it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 10.85it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.42it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.31it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.12it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.04it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.89it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.67it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.83it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 10.59it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 10.65it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.23it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.30it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.34it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.20it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.23it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.88it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.87it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.67it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.60it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.71it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.11it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.75it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 11.84it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 10.53it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 10.82it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.06it/s]
+  50/54 (54s)
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.12it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.07it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.24it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.08it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.96it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.04it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.29it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 11.55it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00,  9.23it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00,  9.22it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  90%|█████████ | 9/10 [00:00<00:00,  9.28it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:01<00:00,  9.38it/s]Filling required variables: 100%|██████████| 10/10 [00:01<00:00,  9.64it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.23it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.36it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 12.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 12.30it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.07it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 12.19it/s]
+Filling required variables:   0%|          | 0/10 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 2/10 [00:00<00:00, 12.17it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 4/10 [00:00<00:00, 12.10it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 6/10 [00:00<00:00, 10.65it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 8/10 [00:00<00:00, 11.17it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.50it/s]Filling required variables: 100%|██████████| 10/10 [00:00<00:00, 11.42it/s]
+  54/54 (59s)
+
+===== B_transfer (AR6-harmonised DB)  vs  C_rawdb (raw-reported DB) =====
+                                                          median_abs  p95_abs   bias
+species                                       variant                               
+Emissions|BC                                  B_transfer       0.225    2.180  0.143
+                                              C_rawdb          0.188    2.008  0.008
+Emissions|CH4                                 B_transfer       0.113    0.631  0.041
+                                              C_rawdb          0.102    0.609  0.001
+Emissions|CO                                  B_transfer       0.147    0.858  0.080
+                                              C_rawdb          0.131    0.787  0.007
+Emissions|CO2|AFOLU                           B_transfer       0.540   12.459 -0.343
+                                              C_rawdb          0.564   10.034 -0.311
+Emissions|CO2|Energy and Industrial Processes B_transfer       0.109    2.261 -0.055
+                                              C_rawdb          0.110    2.045 -0.063
+Emissions|N2O                                 B_transfer       0.138    0.358  0.026
+                                              C_rawdb          0.095    0.367 -0.022
+Emissions|NOx                                 B_transfer       0.174    0.572  0.154
+                                              C_rawdb          0.074    0.505  0.020
+Emissions|OC                                  B_transfer       0.232    3.298  0.085
+                                              C_rawdb          0.236    3.044 -0.000
+Emissions|Sulfur                              B_transfer       0.125    0.396  0.088
+                                              C_rawdb          0.104    0.397  0.034
+Emissions|VOC                                 B_transfer       0.326    1.161  0.326
+                                              C_rawdb          0.154    0.787  0.042
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-laurenmoody-PycharmProjects-PythonProject/bdfcd468-dbb0-441c-900a-fed81543e682/scratchpad/s2_test_c.py", line 125, in <module>
+    EOF
+NameError: name 'EOF' is not defined

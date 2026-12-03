@@ -1,0 +1,41 @@
+demo_macc_figure.py companion notes -- R = 416 tCO2/tN2O (net-zero-CO₂ anchor, evaluated 2100)
+PROVISIONAL. Not a result. Not for citation.
+
+Measures in curve: 5 of 24 INCLUDE_IN_MACC=YES rows.
+Total potential represented: 1.030 Mt N2O/yr = 9.0% of 2020 ar6 N2O (11.503 Mt N2O/yr, Tier B pooled median).
+
+CROSSING STRUCTURE (below = whole cost range under the band's low edge):
+  Wastewater - process optimisation [Winiwarter 2018 (free co-benefit)]: $0-0  daccs_current=below, daccs_scale=below, beccs_ipcc=below, biochar=below, afforestation=below
+  Wastewater - process optimisation [UNEP/FAO 2024]: $5,500-5,500  daccs_current=below, daccs_scale=below, beccs_ipcc=below, biochar=below, afforestation=overlaps
+  Adipic + nitric acid abatement (4 measures, combined): $66-1,311  daccs_current=below, daccs_scale=below, beccs_ipcc=below, biochar=below, afforestation=below
+
+INDUSTRIAL GROUPING: option (a). The 0.60 Mt N2O/yr UNEP/FAO 2024 (2050) potential covers adipic +
+  nitric acid combined and is NOT split in any source in the table, so the four measures are one block
+  at width 0.60, cost spanning $66 (adipic catalytic) to $1,311 (adipic twin device). NOTE: this
+  potential sits in notes_and_gaps, not global_potential_MtN2O_yr; under the literal inclusion rule the
+  block would be excluded (run with --strict-potential-column to see that version).
+
+CONFLICTS (not resolved):
+  Wastewater process optimisation cost: Winiwarter 2018 EUR0/tCO2eq vs UNEP/FAO 2024 $5,500/tN2O. Both drawn.
+  Grazing cattle nitrification inhibitors EFFICACY: Winiwarter -24% vs Soares et al. 2023 -56.6%
+    (n=2164 obs, 95% CI -51.1 to -61.5). This changes POTENTIAL (x-width), not cost. The measure has no
+    sourced global potential yet, so it appears only in the cost-only panel ($97,700); when a potential is
+    sourced, the two efficacies give widths differing by a factor 56.6/24 = 2.36.
+
+EXCLUDED -- INCLUDE_IN_MACC = NO (do not reduce N2O, or effect too weak/unmeasured):
+  EEF - coated fertiliser: N2O effect -12  -- n=4 and weak effect
+  Fertiliser timing - 4 splits: N2O effect -2  -- no effect at 4 splits
+  New cultivar - high NUE: N2O effect -7  -- n=4 and effect not distinguishable from zero
+  Organic amendment - overall: N2O effect +1  -- INCREASES N2O. Not an N2O measure. Manure +31%, straw -4%, biochar -19%
+  Organic amendment - manure: N2O effect +31  -- INCREASES N2O by 31%
+  Legume rotation: N2O effect +30  -- INCREASES N2O by 30%. Good for leaching/runoff/ammonia, bad for N2O
+  Buffer zone: N2O effect no N2O panel  -- no N2O effect measured at all - only leaching and runoff reported
+  No-tillage: N2O effect 0  -- ZERO N2O effect with n=34 - well sampled, genuinely no effect. Also raises NH3 by 111%
+
+DIETARY SHIFT (EXCLUDE): 0.055-0.181 Mt N2O/yr (Cui 2024 Fig 7A 35.2 Gg N; Sun et al 115; EAT-Lancet 57).
+  Shown as a non-technical wedge arrow outside the curve; not a technology; no $/t constructed.
+
+POTENTIAL SOURCED, COST NOT SOURCED (not drawn as blocks):
+  Fertiliser timing - split application (overall): 0.211 Mt (Cui 2024 (134.4 Gg N-N2O))
+  Fertiliser placement - deep placement: 0.077 Mt (Cui 2024 (48.8 Gg N-N2O))
+  Irrigation - overall: 0.103 Mt (Cui 2024 Fig 7A at Gu adoption rate)

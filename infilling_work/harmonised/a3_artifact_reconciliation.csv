@@ -1,0 +1,26 @@
+Model,Scenario,category,n2026_5_Mt,in_completeness_inventory,passes_completeness_filter,excluded_by_current_floor_check,reason
+GAINS-dw4,ECLIPSEv6b_CLE,not-in-vetted-metadata,0.009975856058,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+GAINS-dw4,ECLIPSEv6b_MFR,not-in-vetted-metadata,0.008840510113100001,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+GEM-E3 V1,CD-LINKS_INDCi,not-in-vetted-metadata,0.008907411905543953,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+GEM-E3 V1,CD-LINKS_NPi,not-in-vetted-metadata,0.009057794633093417,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+GEM-E3 V1,CD-LINKS_NPi2020_1000,not-in-vetted-metadata,0.008741388023230868,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+GEM-E3 V1,CD-LINKS_NPi2020_1600,not-in-vetted-metadata,0.008647836763350928,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+GEM-E3 V1,CD-LINKS_NPi2020_400,not-in-vetted-metadata,0.006175319658168147,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_BCOC-EndU,C7,0.0097518272643,True,True,True,N2O(2026.5)=0.0098 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_Baseline,C7,0.009744253962700001,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_CH4-Only,not-in-vetted-metadata,0.0097441967938,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_ClimPolicy,not-in-vetted-metadata,0.0068499153305,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_ClimPolicy+SLCF,not-in-vetted-metadata,0.006749423443199999,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_D_BCOC-Red,C7,0.009744253962700001,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_D_CH4-ClimPolicy,not-in-vetted-metadata,0.0097441967938,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_D_CO2-Only,C4,0.0097229728311,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_D_Frozen-CH4,C7,0.0097442550937,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_D_Frozen-EF,C7,0.0097442550937,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_D_Frozen-EF-EndU,C7,0.009744253962700001,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_D_Frozen-EF-SLCF,C7,0.0097442550937,True,True,True,N2O(2026.5)=0.0097 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_SLCF,not-in-vetted-metadata,0.009751858492,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_Slower-Action,not-in-vetted-metadata,0.008941526886937735,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_Slower-Action+SLCF,not-in-vetted-metadata,0.008881965943396224,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_Slower-to-faster,C2,0.008941526886937735,True,True,True,N2O(2026.5)=0.0089 Mt < floor -> EXCLUDED by current floor check
+POLES EMF30,EMF30_Slower-to-faster+SLCF,not-in-vetted-metadata,0.0088819668867,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized
+POLES EMF30,EMF30_Slower-to-faster+SLCF+HFC,not-in-vetted-metadata,0.0088819668867,False,,True,not in AR6-metadata-vetted.csv / not C1-C8 categorized

@@ -1,0 +1,12 @@
+figure_2_grid -- plotted numbers
+============================================================
+
+--- 2026 anchor: arms ['grid_2026_minus50', 'grid_2026_minus25', 'grid_2026_25', 'grid_2026_50', 'grid_2026_75', 'zeroN2O_2026'] ---
+  Panel C fit: slope=+0.00788 K/K  95% CI [+0.00639, +0.00938]  R2=0.0840  n=1174
+
+--- nzco2 anchor: arms ['grid_nzco2_25', 'grid_nzco2_50', 'grid_nzco2_75', 'zeroN2O_nzco2'] ---
+  Panel C fit: slope=-0.07402 K/K  95% CI [-0.08002, -0.06803]  R2=0.4770  n=647
+
+--- nzghg anchor: arms ['grid_nzghg_25', 'grid_nzghg_50', 'grid_nzghg_75', 'zeroN2O_nzghg'] ---
+  Panel C fit: slope=-0.05765 K/K  95% CI [-0.06432, -0.05097]  R2=0.4627  n=337
+

@@ -1,0 +1,17 @@
+figure2_revise_slide -- method notes moved off the slide
+============================================================
+
+1174 AR6 scenarios (C1-C8, merged pool) x 841 climate configs.
+Bands are the middle 50/80/90% of scenarios BY N2O AMBITION (not a confidence
+interval); black line = median (pct50). Numbers at the right edge of each panel are
+each band's actual value at 2200; labels nudged apart (with a leader line) where two
+values sit close together -- the colour blocks themselves are unaffected.
+Panel A: N2O emissions as % of the ar6 arm's 2026 level. Panel B: warming vs the
+ar6 arm (K). Dashed black line = Zero N2O from 2026. Grey span = pre-policy period.
+
+Drawn by figure2_revise.panel_A_v3 / panel_B_v3 / add_ranking_key_v3 (unmodified);
+hue swapped via figure2_revise_v4.single_hue_base; text enlarged after drawing.
+  _v5_slide_blue: #0072B2 (Okabe-Ito blue)
+  _v5_slide_vermillion: #D55E00 (Okabe-Ito vermillion)
+  _v5_slide_bluishgreen: #009E73 (Okabe-Ito bluish green)
+  _v5_slide_purple: #CC79A7 (Okabe-Ito reddish purple)

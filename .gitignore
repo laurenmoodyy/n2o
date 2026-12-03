@@ -1,0 +1,15 @@
+# Large model outputs (tens of GB; GitHub rejects files over 100 MB)
+raw_output/
+postrun/
+
+# Raw AR6 database (over 100 MB) - download from the IIASA AR6 Scenario Explorer
+data/AR6_Scenarios_Database_World_v1.1.csv
+
+# Downloaded caches and Python/Mac clutter
+pooch_cache/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.idea/
+.venv/

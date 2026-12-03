@@ -1,0 +1,68 @@
+rcross -- year R crosses GWP100 (273 AR6, 298 AR4)
+R pooled over (scenario x config); C8 excluded (Tier E non-convergence). 'year Y' = timepoint Y+0.5.
+Emissions are freeze-forward after 2100: crossings marked [frozen span] are in a constant-emissions counterfactual, not a projection.
+R is a sustained-flow rate, GWP100 a pulse metric: the crossing is informative, not an equivalence test.
+
+=== 2026 anchor
+  C1-C5 pooled  R(2050)= 422.0  R(2100)= 339.4  R(2299)= 109.2  (first defined 2027)
+      crosses 273 (AR6): 2028.4 (up), 2138.9 [frozen span]  -> final downward crossing 2138.9
+      crosses 298 (AR4): 2028.6 (up), 2127.4 [frozen span]  -> final downward crossing 2127.4
+      within +/-10% of 273 (246-300): 26 years, 2127-2152
+      pooled 16-84% band contains 273: 2096-2163 (68 yr)
+      pooled vs median-of-scenario-medians: max 3.4% difference overall, 3.4% once >= 50% of scenarios are active (from 2027; n active max 895)
+  C1            R(2050)= 415.5  R(2100)= 348.9  R(2299)= 126.5  (first defined 2027)
+      crosses 273 (AR6): 2028.4 (up), 2137.4 [frozen span]  -> final downward crossing 2137.4
+      crosses 298 (AR4): 2028.6 (up), 2126.2 [frozen span]  -> final downward crossing 2126.2
+      within +/-10% of 273 (246-300): 26 years, 2126-2151
+  C2            R(2050)= 410.4  R(2100)= 339.7  R(2299)= 127.1  (first defined 2027)
+      crosses 273 (AR6): 2028.4 (up), 2133.3 [frozen span]  -> final downward crossing 2133.3
+      crosses 298 (AR4): 2028.6 (up), 2123.2 [frozen span]  -> final downward crossing 2123.2
+      within +/-10% of 273 (246-300): 22 years, 2123-2144
+  C3            R(2050)= 422.6  R(2100)= 343.3  R(2299)= 110.1  (first defined 2027)
+      crosses 273 (AR6): 2028.4 (up), 2139.4 [frozen span]  -> final downward crossing 2139.4
+      crosses 298 (AR4): 2028.6 (up), 2127.7 [frozen span]  -> final downward crossing 2127.7
+      within +/-10% of 273 (246-300): 26 years, 2127-2152
+  C4            R(2050)= 424.5  R(2100)= 336.1  R(2299)= 101.7  (first defined 2027)
+      crosses 273 (AR6): 2028.4 (up), 2139.7 [frozen span]  -> final downward crossing 2139.7
+      crosses 298 (AR4): 2028.6 (up), 2128.2 [frozen span]  -> final downward crossing 2128.2
+      within +/-10% of 273 (246-300): 25 years, 2128-2152
+  C5            R(2050)= 429.6  R(2100)= 328.5  R(2299)= 100.3  (first defined 2027)
+      crosses 273 (AR6): 2028.3 (up), 2144.7 [frozen span]  -> final downward crossing 2144.7
+      crosses 298 (AR4): 2028.5 (up), 2132.5 [frozen span]  -> final downward crossing 2132.5
+      within +/-10% of 273 (246-300): 27 years, 2132-2158
+  C6            R(2050)= 430.4  R(2100)= 329.1  R(2299)= 157.7  (first defined 2027)
+      crosses 273 (AR6): 2028.2 (up), 2164.9 [frozen span]  -> final downward crossing 2164.9
+      crosses 298 (AR4): 2028.4 (up), 2149.8 [frozen span]  -> final downward crossing 2149.8
+      within +/-10% of 273 (246-300): 35 years, 2149-2183
+  C7            R(2050)= 425.9  R(2100)= 250.1  R(2299)= 325.6  (first defined 2027)
+      crosses 273 (AR6): 2028.2 (up), 2092.1, 2244.5 (up) [frozen span]  -> final downward crossing 2092.1
+      crosses 298 (AR4): 2028.4 (up), 2085.0, 2270.2 (up) [frozen span]  -> final downward crossing 2085.0
+      within +/-10% of 273 (246-300): 79 years, 2028-2272 (not contiguous)
+
+=== net-zero-CO2 anchor
+  C1-C5 pooled  R(2050)= 292.3  R(2100)= 416.1  R(2299)= 150.5  (first defined 2033)
+      crosses 273 (AR6): 2039.3 (up), 2044.2, 2047.5 (up), 2180.1 [frozen span]  -> final downward crossing 2180.1
+      crosses 298 (AR4): 2039.6 (up), 2044.1, 2047.9 (up), 2049.5, 2050.5 (up), 2166.6 [frozen span]  -> final downward crossing 2166.6
+      within +/-10% of 273 (246-300): 33 years, 2050-2197 (not contiguous)
+      pooled 16-84% band contains 273: 2036-2215 (103 yr)
+      pooled vs median-of-scenario-medians: max 77.9% difference overall, 2.6% once >= 50% of scenarios are active (from 2069; n active max 647)
+  C1            R(2050)= 346.3  R(2100)= 399.5  R(2299)= 150.0  (first defined 2033)
+      crosses 273 (AR6): 2039.3 (up), 2044.4, 2046.6 (up), 2165.7 [frozen span]  -> final downward crossing 2165.7
+      crosses 298 (AR4): 2039.6 (up), 2044.3, 2047.1 (up), 2152.6 [frozen span]  -> final downward crossing 2152.6
+      within +/-10% of 273 (246-300): 33 years, 2047-2183 (not contiguous)
+  C2            R(2050)= 218.9  R(2100)= 397.6  R(2299)= 152.9  (first defined 2044)
+      crosses 273 (AR6): 2052.6 (up), 2163.4 [frozen span]  -> final downward crossing 2163.4
+      crosses 298 (AR4): 2052.9 (up), 2151.5 [frozen span]  -> final downward crossing 2151.5
+      within +/-10% of 273 (246-300): 28 years, 2151-2178
+  C3            R(2050)= 560.4  R(2100)= 423.9  R(2299)= 148.7  (first defined 2045)
+      crosses 273 (AR6): 2047.4 (up), 2051.7, 2055.6 (up), 2058.7, 2062.9 (up), 2065.7, 2068.2 (up), 2185.0 [frozen span]  -> final downward crossing 2185.0
+      crosses 298 (AR4): 2047.6 (up), 2051.6, 2055.8 (up), 2058.6, 2063.6 (up), 2065.4, 2068.8 (up), 2171.4 [frozen span]  -> final downward crossing 2171.4
+      within +/-10% of 273 (246-300): 34 years, 2063-2200 (not contiguous)
+  C4            R(2050)=   nan  R(2100)= 431.4  R(2299)= 151.2  (first defined 2055)
+      crosses 273 (AR6): 2059.5 (up), 2066.2, 2071.0 (up), 2192.6 [frozen span]  -> final downward crossing 2192.6
+      crosses 298 (AR4): 2059.7 (up), 2066.1, 2071.4 (up), 2178.7 [frozen span]  -> final downward crossing 2178.7
+      within +/-10% of 273 (246-300): 33 years, 2071-2209 (not contiguous)
+  C5            R(2050)=   nan  R(2100)= 427.1  R(2299)= 153.8  (first defined 2074)
+      crosses 273 (AR6): 2079.6 (up), 2202.1 [frozen span]  -> final downward crossing 2202.1
+      crosses 298 (AR4): 2079.8 (up), 2188.5 [frozen span]  -> final downward crossing 2188.5
+      within +/-10% of 273 (246-300): 31 years, 2188-2218

@@ -1,0 +1,71 @@
+figure_7_forcing_matched -- R table
+============================================================
+
+R [tCO2/tN2O] = 1000 x removal[GtCO2/yr] / N2O_abated[MtN2O/yr], paired per (scenario,config), median-of-ratio (not ratio-of-medians).
+R is a SUSTAINED-FLOW forcing-matched rate, not a pulse metric like GWP100 -- not directly comparable, shown for reference only.
+
+category anchor  window     median        p16        p84  n_scen
+      C1  nzco2    2100 401.355667 333.507933 471.630378      87
+      C1  nzco2 plateau 155.549866 108.315867 212.619497      87
+      C2  nzco2    2100 399.223704 337.099472 465.533851     132
+      C2  nzco2 plateau 157.239379  87.451907 254.311102     132
+      C3  nzco2    2100 424.830557 359.088298 495.002263     247
+      C3  nzco2 plateau 154.836117 119.076305 199.681913     247
+      C4  nzco2    2100 430.723006 353.701896 512.945823     114
+      C4  nzco2 plateau 157.926896 119.314604 201.517632     114
+      C5  nzco2    2100 420.354739 312.411590 523.348721      67
+      C5  nzco2 plateau 161.092729 121.990775 204.293131      67
+      C1  nzghg    2100 415.764214 345.157868 489.543941      49
+      C1  nzghg plateau 185.080643 108.365912 260.540298      49
+      C2  nzghg    2100 418.110062 352.682329 486.493149     116
+      C2  nzghg plateau 174.901903  95.691945 274.564831     116
+      C3  nzghg    2100 433.987000 362.309759 505.129719      93
+      C3  nzghg plateau 166.834521 118.283068 224.426727      93
+      C4  nzghg    2100 419.036528 318.394956 515.771280      52
+      C4  nzghg plateau 173.198969 127.047095 216.778781      52
+      C5  nzghg    2100 372.931857 169.681159 482.619399      27
+      C5  nzghg plateau 158.247395 117.813427 196.215892      27
+      C1   2026    2100 351.201193 292.600002 410.827058      90
+      C1   2026 plateau 130.513781  86.331465 184.160100      90
+      C2   2026    2100 341.486733 285.099694 396.968520     132
+      C2   2026 plateau 130.283465  57.886025 232.589281     132
+      C3   2026    2100 344.924334 282.074033 406.693764     305
+      C3   2026 plateau 113.728597  81.954532 154.795274     305
+      C4   2026    2100 337.336779 258.395815 409.268575     158
+      C4   2026 plateau 105.402989  74.711744 148.777886     158
+      C5   2026    2100 329.540408 243.797525 413.963994     210
+      C5   2026 plateau 104.652240  75.306153 158.279344     210
+      C6   2026    2100 329.937757 242.903742 420.117028      97
+      C6   2026 plateau 161.558095 106.372734 265.869026      97
+      C7   2026    2100 252.800273 158.503752 373.320356     153
+      C7   2026 plateau 317.002782 155.552771 544.531440     153
+
+GWP100 (AR6) = 273.0, GWP100 (AR4) = 298.0
+
+MACC status (nzco2/2100 build): exists, plotted: 2100, $26-$325,091/tN2O over 0-69.6% coverage
+
+Break-even P_N2O at each CDR cost marker (nzco2/2100, per-category R):
+  DACCS today (large plant) ($600/tCO2):
+    C1: N2O abatement cheaper below $240,813/tN2O
+    C2: N2O abatement cheaper below $239,534/tN2O
+    C3: N2O abatement cheaper below $254,898/tN2O
+    C4: N2O abatement cheaper below $258,434/tN2O
+    C5: N2O abatement cheaper below $252,213/tN2O
+  DACCS 2050 central ($250/tCO2):
+    C1: N2O abatement cheaper below $100,339/tN2O
+    C2: N2O abatement cheaper below $99,806/tN2O
+    C3: N2O abatement cheaper below $106,208/tN2O
+    C4: N2O abatement cheaper below $107,681/tN2O
+    C5: N2O abatement cheaper below $105,089/tN2O
+  BECCS central ($200/tCO2):
+    C1: N2O abatement cheaper below $80,271/tN2O
+    C2: N2O abatement cheaper below $79,845/tN2O
+    C3: N2O abatement cheaper below $84,966/tN2O
+    C4: N2O abatement cheaper below $86,145/tN2O
+    C5: N2O abatement cheaper below $84,071/tN2O
+  ERW central ($150/tCO2):
+    C1: N2O abatement cheaper below $60,203/tN2O
+    C2: N2O abatement cheaper below $59,884/tN2O
+    C3: N2O abatement cheaper below $63,725/tN2O
+    C4: N2O abatement cheaper below $64,608/tN2O
+    C5: N2O abatement cheaper below $63,053/tN2O

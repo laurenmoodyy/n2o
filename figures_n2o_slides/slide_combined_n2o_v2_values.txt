@@ -1,0 +1,25 @@
+slide_combined_n2o_v2 -- plotted values (C2 drawn in #3D9BD8)
+============================================================
+
+LEFT: N2O emissions by IPCC (AR6) category, % of each category's median 2025.5 level.
+Box-whisker column labelled '2100' = t = 2099.5. Labels beside the black bars are
+the MEDIAN across the category's scenarios (the bar is a median, not a mean).
+
+category     n  median % of 2025   Mt N2O/yr @2099.5
+C2         132             59.3%               6.533
+C4         158             60.8%               6.742
+C6          97             76.2%               8.654
+Left y-axis: 0 to 170.6 % (shared with the five single-panel variants).
+
+RIGHT: N2O-attributable removal burden after the net-zero GHG crossing, 2070-2199.5, C2, C4 only.
+Line = median across scenarios (after median over configs), band = 16th-84th pct;
+gated where n_active >= max(6, 0.6 x n_reached). n = scenarios reaching net-zero GHG
+(a different population from the left panel's).
+Scope check (C6/C7/C8 net-zero scenarios, expected 0): C6/nzco2=0; C6/nzghg=0; C7/nzco2=0; C7/nzghg=0; C8/nzco2=0; C8/nzghg=0
+
+category  n_reached  first point  median there  median @2100  median @2200  (GtCO2/yr)
+C2              116       2072.5         2.628         2.751         1.618
+C4               52       2089.5         1.954         2.521         1.821
+Right y-axis: 0 to 4.08 GtCO2/yr (fitted to C2/C4 in the window).
+
+Smallest text on the figure: 12.0 pt.

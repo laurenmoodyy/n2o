@@ -1,0 +1,68 @@
+excluded scenarios to recover: 357
+reading raw AR6 rows ...
+  14208 rows
+  14208 annual (scenario,variable) series
+infiller DB series per variable:
+  Emissions|CO2                                    1202
+  Emissions|CH4                                    1202
+  Emissions|N2O                                    1202
+  Emissions|CO2|AFOLU                              1187
+  Emissions|CO2|Energy and Industrial Processes    1176
+  Emissions|BC                                     991
+  Emissions|OC                                     1008
+  Emissions|NOx                                    1008
+  Emissions|CO                                     998
+  Emissions|VOC                                    998
+  Emissions|Sulfur                                 1202
+  Emissions|CH4|AFOLU                              1017
+  Emissions|N2O|AFOLU                              1017
+
+infilling ['Emissions|BC', 'Emissions|CO', 'Emissions|NOx', 'Emissions|OC', 'Emissions|VOC'] for 243 scenarios (lead Emissions|CO2) ...
+Filling required variables:   0%|          | 0/5 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  20%|██        | 1/5 [00:00<00:01,  2.22it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  40%|████      | 2/5 [00:00<00:01,  2.44it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  60%|██████    | 3/5 [00:01<00:00,  2.50it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  80%|████████  | 4/5 [00:01<00:00,  2.51it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 5/5 [00:02<00:00,  2.52it/s]Filling required variables: 100%|██████████| 5/5 [00:02<00:00,  2.49it/s]
+
+infilling ['Emissions|CH4|AFOLU'] for 185 scenarios (lead Emissions|CH4) ...
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.58it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.58it/s]
+
+infilling ['Emissions|N2O|AFOLU'] for 185 scenarios (lead Emissions|N2O) ...
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]
+
+wrote 1418 infilled rows -> infilling_work/infilled_emissions_AR6format.csv
+
+method breakdown:
+method
+qrw     1377
+diff      41
+FAILED: 0
+
+negatives clipped (rows with any):
+Empty DataFrame
+Columns: [size, sum, max]
+Index: []
+
+=== RECOVERY by category ===
+          recovered  excluded  still_missing
+Category                                    
+C1               28        28              0
+C2               38        38              0
+C3               98        98              0
+C4               61        61              0
+C5               57        57              0
+C6               20        20              0
+C7               50        50              0
+C8                5         5              0
+
+TOTAL recovered: 357 / 357

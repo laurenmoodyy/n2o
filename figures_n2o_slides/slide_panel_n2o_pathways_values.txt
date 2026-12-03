@@ -1,0 +1,37 @@
+slide_panel_n2o_pathways -- labelled values and method notes
+================================================================
+
+Absolute N2O level shown beside the box-whisker column (labelled '2100' on the
+figure; the data point is t = 2099.5 -- the last AR6 timepoint before the
+post-2100 freeze convention).
+Source: postrun/tierB/n2o.npz, arm 'ar6', p50 column (config-invariant -- asserted
+by figure_revise_common.tier_b_arm_p50), median across the category's scenarios
+= pooled median across (scenario x config). Exact; no uncertainty band attached.
+Units: Mt N2O/yr (postrun_manifest.UNITS) -- NO 44/28 conversion applied.
+
+category     n   2025.5 median   2099.5 median  (Mt N2O/yr)
+C1          90          10.482           6.946
+C2         132          11.019           6.533
+C4         158          11.095           6.742
+C6          97          11.351           8.654
+C7         153          12.094          13.000
+
+Variants:
+  slide_panel_n2o_pathways_C1C4C7: C1, C4, C7
+  slide_panel_n2o_pathways_C2C4C7: C2, C4, C7
+  slide_panel_n2o_pathways_C2C4C6: C2, C4, C6
+  slide_panel_n2o_pathways_C4C6C7: C4, C6, C7
+  slide_panel_n2o_pathways_C1C4C6: C1, C4, C6
+
+Shared y-axis: 0 to 170.61 % of 2025 level, from the 5-95% bands of C1, C2, C4, C6, C7 only (not all eight categories).
+
+Note: C1 sits ABOVE C2 and C4 at 2100 in absolute N2O -- non-monotonic with
+ambition. Real feature of the data; not reordered or rescaled.
+
+Method notes (dropped from the slide, kept here):
+  N2O emissions by AR6 category with 5-95% bands -- median across each category's
+  scenarios (Tier B, ar6 arm, config-invariant); box-whisker at right = 2099.5
+  spread (whisker 5-95%, box 25-75%, bar = median), axis cut off at 2100.
+  Each line is normalised to its category's median 2025.5 level.
+  Panel code: copy of figure1_revise.panel_A_v4 as of 2026-12-01, plus `cats`,
+  evenly spaced box slots, and slide font sizes.

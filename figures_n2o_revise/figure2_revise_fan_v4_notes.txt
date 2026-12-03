@@ -1,0 +1,13 @@
+figure2_revise_fan_v4 -- hue variants of figure2_revise_fan_v3_single_hue_noC
+======================================================================
+
+Drawn by figure2_revise.build_fan_v3(kind='single_hue', show_panelC=False), unmodified.
+Only the base hue changes (lightness steps outer/middle/inner/median = 0.88/0.68/0.46/0.16,
+key core 0.22 -- same for every hue, so the ramp is monotonic light->dark everywhere).
+
+  _v4_blue         #0072B2  (Okabe-Ito blue)
+  _v4_vermillion   #D55E00  (Okabe-Ito vermillion)
+  _v4_bluishgreen  #009E73  (Okabe-Ito bluish green)
+  _v4_purple       #CC79A7  (Okabe-Ito reddish purple)
+
+_v4_blue is the unchanged baseline (should match figure2_revise_fan_v3_single_hue_noC).

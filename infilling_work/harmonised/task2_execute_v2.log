@@ -1,0 +1,54 @@
+usable pool: 1183
+tier 2 (split via decomposer): 551 scenarios
+tier 3 (CO2-led, unchanged): 190 scenarios
+tier-2 donor pool (agg + all 7 components complete): 445
+tier 2: decomposer predicted 3857 (scenario, species) series for 551 scenarios x 7 species
+Filling required variables:   0%|          | 0/7 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  14%|█▍        | 1/7 [00:00<00:02,  3.00it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  29%|██▊       | 2/7 [00:00<00:01,  3.04it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  43%|████▎     | 3/7 [00:01<00:01,  2.91it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  57%|█████▋    | 4/7 [00:01<00:01,  2.94it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  71%|███████▏  | 5/7 [00:01<00:00,  3.06it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables:  86%|████████▌ | 6/7 [00:01<00:00,  3.06it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 7/7 [00:02<00:00,  3.08it/s]Filling required variables: 100%|██████████| 7/7 [00:02<00:00,  3.04it/s]
+
+method/tier breakdown:
+tier             method                
+tier2_decompose  decompose_timedepratio    2717
+tier3_co2_led    qrw                       1330
+FAILED: 0
+
+wrote infilling_work/harmonised/infilled_emissions_hfc_harmonised.csv (4047 rows) -- supersedes task2_execute.py's QRW-tier-2 output
+
+=== PIN check: usable pool identical before/after tier-2 method change? True (1183 -> 1183) ===
+
+=== conservation re-check, full 551 tier-2 scenarios (4959 scenario-years) ===
+median: -0.000000
+p5: -0.224674
+p95: 0.000000
+share off by >1%: 0.3448
+share off by >0.01%: 0.3448
+max abs: 1.11835958

@@ -1,0 +1,30 @@
+figure2_revise -- plotted numbers
+============================================================
+
+Pool: 1174 scenarios x 841 configs (Tier A/B, merged postrun pool).
+
+Direction check (median N2O, Mt/yr, at 2100.0, across all scenarios):
+  pct05 = 13.0765  (least ambitious -- highest N2O)
+  pct95 = 5.4857  (most ambitious -- lowest N2O)
+  Confirmed pct05 > pct95, i.e. the documented ranking direction, before drawing any band.
+
+Panel C fit (x = pct05-pct95 dT at 2100, y = ar6 2100 warming), same across all three colour variants (bands don't change the panel C data):
+      viridis: slope=-0.00424 K/K  95% CI [-0.00464, -0.00384]  R2=0.2680  n=1174
+   single_hue: slope=-0.00424 K/K  95% CI [-0.00464, -0.00384]  R2=0.2680  n=1174
+    diverging: slope=-0.00424 K/K  95% CI [-0.00464, -0.00384]  R2=0.2680  n=1174
+
+Band construction: fill_between of the ACROSS-SCENARIOS median line of each named percentile arm (pct05/10/25/75/90/95), nested around the pct50 line -- NOT a per-scenario spread (each pctXX arm is a single shared fractional pathway grafted onto every scenario's own 2026.5 level, so its across-scenario spread is ~0 by construction; see the module docstring and figure_revise_common.py).
+
+Colour treatments: viridis (sequential, 3 points sampled at 0.12/0.42/0.72), single_hue (Okabe-Ito blue #0072B2, lightness 0.88/0.68/0.46 outer->inner), diverging (RdBu_r, split at pct50: warm=less-ambitious side, cool=more-ambitious side).
+
+v2 (2026-09-24 follow-up, _v2/_v2_*_noC files, v1 untouched):
+  Dropped the ar6 line from Panel A (the solid 'unmodified' line) and Panel B (the bold axhline(0) styled as an ar6 reference -- now a plain thin grey zero line, unlabelled).
+  Fixed the key: pct50 used to get its OWN fill segment coloured literally 'black' (the scheme's line colour, reused by mistake for the fill too). Now pct50 has no fill of its own -- the gradient runs smoothly through it -- and the median is marked with a black LINE only. Key x-axis is now the actual percentile VALUE (5..95), not 7 equal steps, so segment widths are proportional (25-50 spans 25 units, 5-10 spans 5 units -- exactly 5x) and the gradient is smooth (imshow), not discrete blocks.
+  Added a matching smooth vertical range indicator at the right edge of Panel A and Panel B: same gradient construction, positioned by each band's ACTUAL VALUE at 2200 (not percentile rank), with the value labelled at all 7 percentile positions and a black line at the median.
+  Panel A: title shortened to 'N2O Pathways (Ranked Ambition)'; y-label shortened to 'N2O emissions (% of 2026)'; legend removed, replaced with a plain 'Zero N2O' text label on the dashed line (Panel B gets the same text label, no legend change needed there since it never had one).
+  New: figure2_revise_fan_v2_{viridis,single_hue,diverging}_noC -- same Panel A/B, Panel C omitted (2-panel figure).
+
+v3 (2026-09-24 follow-up, _v3/_v3_*_noC files, v1/v2 untouched):
+  Key and range indicator switched from a smooth/blended gradient to DISCRETE colour blocks that match draw_fan's own fill_between segments exactly (outer/middle/inner, or the diverging warm/cool sub-bands) -- no colour is invented at pct50 any more; it's a boundary between two real segments, marked with a black line. Key x-axis unchanged (actual percentile value 5..95, proportional widths).
+  Range-indicator value labels are now decluttered (_declutter_labels): if two consecutive values (e.g. pct90/pct95) sit closer together than 13% of the panel's y-range, the lower label is nudged down just enough to clear -- the coloured blocks/median line stay at their true positions, only the TEXT moves.
+  Panel A title -> Title Case ('N2O Emissions Pathways (Ranked Ambition)'); 'year' -> 'Year' on both panels' x-axis. Panel B's 'Zero N2O' label moved up and to the right (was sitting below the line near x=2115; now above it, near x=2160).

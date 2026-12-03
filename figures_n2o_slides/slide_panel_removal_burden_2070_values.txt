@@ -1,0 +1,28 @@
+slide_panel_removal_burden_2070 -- plotted values and method notes
+================================================================
+
+Anchor: net-zero GHG (zeroN2O_nzghg). Window plotted: 2070-2199.5.
+Categories plotted: C1, C2, C3, C4, C5
+Scope check (scenarios reaching each anchor, expected 0): C6/nzco2=0; C6/nzghg=0; C7/nzco2=0; C7/nzghg=0; C8/nzco2=0; C8/nzghg=0
+
+category  n_reached  first median  median @2200      first 16-84%  (GtCO2/yr)
+C1               49         2.993         1.607         1.48-4.73   (first point t=2075.5, last t=2199.5)
+C2              116         2.628         1.618         0.72-3.89   (first point t=2072.5, last t=2199.5)
+C3               93         2.552         1.670         1.37-3.49   (first point t=2084.5, last t=2199.5)
+C4               52         1.954         1.821         1.44-2.90   (first point t=2089.5, last t=2199.5)
+C5               27         1.998         1.909         1.48-4.20   (first point t=2094.5, last t=2199.5)
+
+y-axis: 0 to 4.97 GtCO2/yr (5% above the highest 84th percentile in the window).
+
+Method notes (dropped from the slide, kept here):
+  N2O-attributable removal burden = postrun/tierE/{cat}/zeroN2O_nzghg.npz 'removal',
+  absolute, median over configs per scenario, then median (line) and 16th-84th
+  percentiles (band) across scenarios, plotted from each scenario's crossing year on.
+  Joined by scenario_id. Gated: drawn only where n_active >= max(6, 0.6 x n_reached).
+  Genuine Tier E model output across the whole axis (unaffected by the post-2100
+  emissions-freeze convention). Net GHG anchor = GWP100 (CH4=28.4, N2O=273).
+  C1-C5 only: C6/C7/C8 have zero scenarios reaching net-zero GHG.
+  n = scenarios in the category that reach net-zero GHG (a different population
+  from Figure 1's n).
+  Panel code: copy of figure3_revise.panel_B_calendar as of 2026-12-01 (x from 2070,
+  y fitted to the window, slide font sizes; dotted 2100 marker when 2100 is inside).

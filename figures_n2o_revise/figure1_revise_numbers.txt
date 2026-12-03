@@ -1,0 +1,42 @@
+figure1_revise -- plotted numbers
+============================================================
+
+Pool: 1174 scenarios (Tier B, ar6 arm, p50 column, config-invariant -- verified, not assumed).
+Baseline for both panels: each scenario's own 2025.5 level. End year: 2099.5 (last real AR6 timepoint before the post-2100 freeze convention).
+
+Panel A: category medians and 2099.5 box-whisker spread (5-95%/25-75%) per category -- see the figure for exact per-category endpoint values.
+
+Panel B:
+  scenarios with CO2 (FFI+AFOLU) reduction > 100% by 2100 (net-negative): 647 / 1174
+  scenarios with N2O reduction > 100% by 2100 (net-negative N2O): 0 / 1174
+  N2O reduction range: [-121.1, 74.9] %, median 28.1%
+  CO2 reduction range: [-149.4, 170.5] %, median 102.0%
+
+By category (median N2O reduction %, median CO2 reduction %, n):
+  C1: N2O  +29.2%   CO2 +121.6%   n=90
+  C2: N2O  +39.3%   CO2 +135.1%   n=132
+  C3: N2O  +33.3%   CO2 +105.9%   n=305
+  C4: N2O  +38.2%   CO2 +107.7%   n=158
+  C5: N2O  +37.6%   CO2  +93.8%   n=210
+  C6: N2O  +22.5%   CO2  +41.6%   n=97
+  C7: N2O   -9.3%   CO2  -32.4%   n=153
+  C8: N2O  -10.6%   CO2  -53.9%   n=29
+
+KDE estimator: scipy.stats.gaussian_kde, default bw_method (Scott's rule, factor n_eff**(-1/(d+4)), d=2).
+
+v2 (2026-09-24 follow-up, _v2/_v2_* files, originals untouched):
+  Panel A v2: x-axis starts 2025 (was 2020); dropped the pre-2026.5 grey span and dashed 2026.5 line (that marks Figure 2's policy divergence, which doesn't happen in this panel -- the actual point all 8 lines cross is 2025.5, the normalisation anchor); box-whisker x-offsets tightened from {4..53 step 7} to {3..24 step 3}, width 1.0->0.8; box-whisker now optional (with_box=False). Median kept for both the line and the box centre.
+  Panel B v2 fried egg: 50%/90% HIGHEST-DENSITY REGIONS (fraction of each category's own probability mass enclosed -- corner.py/seaborn kdeplot's construction, via figure_revise_common.hdi_thresholds), not the original 5-level fraction-of-peak-density contours. Same hue per category; 50% core alpha=0.75 (darker), 90% shell alpha=0.32 (lighter).
+
+v3 (2026-09-24 second follow-up, _v3/_v3_* files, v1/v2 untouched):
+  Panel A v3: box-whisker variant's x-axis is now visibly CUT OFF at 2100 -- bottom spine bounded to [2025,2100], ticks stop at 2100, and the box-whisker margin (2100 -> ~2126) is painted white (drawn after the axhlines/gridlines, before the boxes) so the boxes read as sitting in plain margin space, not a continuation of the time series. Axis labels shortened + enlarged: 'N2O emissions (% of 2025 level)' at fontsize 12.5. Added a real legend (2 cols x 4 rows, fontsize 10.5, no title) -- replaces relying only on inline per-line/per-box text.
+  Panel B v3: title shortened to 'N2O vs CO2 Emissions Reduction'; axis labels shortened + enlarged ('N2O/CO2 emissions reduction 2025-2100 (%)', fontsize 12.5); the net-zero-CO2 reference line's caption shortened from a full sentence to 'Net-Negative CO2 Emissions ↑' directly above the line. Combined v3 figures suppress Panel B's own category legend (Panel A's new legend already covers the whole figure).
+  New Panel B variant, figure1_revise_panelB_kde50_dots_v3: 50% HDI only (no 90% shell), raw per-scenario points plotted lightly (alpha 0.28) underneath as a cloud, per category.
+  Caveat (unchanged from v2, still visible in v3): C8 (n=29) throws a couple of small isolated 90%-HDI islands away from its main blob -- a real property of HDI contours on a sparse sample (isolated outlier points clearing a low density threshold on their own), not a plotting bug.
+
+v4 (2026-09-24 third follow-up, _v4/_v4_* files, v1/v2/v3 untouched):
+  Panel A: legend removed again -- back to per-box 'C1'..'C8' colour-matched text labels directly above each box-whisker (as in v1/v2). Y-axis floor forced to exactly 0 (was -12.3, an artefact of _panel_A_ylim's 8% padding below the lowest 5th-percentile band). Category median lines drawn bolder (lw 2.0 -> 2.6).
+  Panel B: legend removed -- each fried egg is labelled directly on the plot instead, at that category's OWN KDE peak (np.argmax over the same 150x150 grid _fried_egg_hdi already computes), colour-matched with a white path-effect outline for legibility. The 'Net-Negative CO2 Emissions' arrow text is bigger (9pt -> 11pt). Title now reads 'N2O vs CO2 Emissions Reduction (2100)'.
+  Caveat: labelling at the KDE peak places some labels close together where categories overlap heavily (C7/C8 in particular, and C2/C3/C4 near the top) -- flagged rather than hand-tuned with manual offsets, since that would stop being a principled position.
+
+v5 (2026-09-24 fourth follow-up, _v5/_v5_* files, v1-v4 untouched): manual per-category (dx,dy) offsets applied to the v4 KDE-peak label positions (LABEL_OFFSET_V5), spreading C1/C3/C4/C5 into a small diamond around their shared cluster and nudging C7 up-right away from C8. Panel A unchanged from v4.

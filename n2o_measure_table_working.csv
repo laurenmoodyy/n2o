@@ -1,0 +1,41 @@
+measure,sector,n2o_effect_pct,n_studies,efficacy_source,cost_usd_per_tN2O,cost_per_tN2O_source,cost_native,cost_native_source,global_potential_MtN2O_yr,potential_source,INCLUDE_IN_MACC,notes_and_gaps
+Adipic acid - catalytic/thermal reduction,industrial,-95,,Winiwarter 2018 T1,66,Winiwarter EUR0.2/tCO2eq x298 x1.1,15 EUR/ton product,Winiwarter 2018 T1,,,YES,"potential: UNEP-FAO gives 0.60 Mt for adipic+nitric combined 2050; need split"
+Adipic acid - twin reduction device,industrial,-99,,Winiwarter 2018 T1,1311,Winiwarter EUR4/tCO2eq,31 EUR/ton product,Winiwarter 2018 T1,,,YES,as above
+Nitric acid - catalytic/thermal reduction,industrial,-80,,Winiwarter 2018 T1,197,Winiwarter EUR0.6/tCO2eq,0.72 EUR/ton product,Winiwarter 2018 T1,,,YES,as above
+Nitric acid - best available technology,industrial,-94,,Winiwarter 2018 T1,164,Winiwarter EUR0.5/tCO2eq,0.72 EUR/ton product,Winiwarter 2018 T1,,,YES,as above
+Fluidised bed combustion - modifications,energy,-80,,Winiwarter 2018 T1,5245,Winiwarter EUR16/tCO2eq,0.08 EUR/GJ,Winiwarter 2018 T1,,,YES,"UNEP-FAO lists fossil combustion 0.46 Mt but marks cost N/A as decarbonisation co-benefit"
+Anaesthetic - reduced application,N2O use,-20 to -34,,Winiwarter 2018 T1,0,Winiwarter 2018 T1,0 EUR/person,Winiwarter 2018 T1,,,YES,need global N2O-use emissions and abatable share
+Anaesthetic - replace with Xe,N2O use,-100,,Winiwarter 2018 T1,557000-3081000,Winiwarter EUR1700-9400/tCO2eq,12 EUR/person,Winiwarter 2018 T1,,,YES,as above
+Wastewater - process optimisation,wastewater,-40,,Winiwarter 2018 T1,0 or 5500,CONFLICT,0 EUR/person,Winiwarter 2018 T1,0.43,UNEP-FAO 2024 (2050),YES,"COST CONFLICT: Winiwarter EUR0 as free co-benefit; UNEP-FAO $5500/tN2O. Resolve"
+Enhanced-efficiency fertilisers - overall,cropland,-35,98,Gu 2023 Fig S4,16700-33100,Winiwarter EUR51-101/tCO2eq,"inhibitors 8-100% premium; slow/controlled-release 50-1200% premium",Gu 2023 Table S2,,,YES,"Winiwarter's 34-38% matches Gu's NI -39% independently. Good cross-check"
+EEF - nitrification inhibitor only,cropland,-39,65,Gu 2023 Fig S4,16700-33100,Winiwarter,8-100% premium,Gu 2023 Table S2,,,YES,best-sampled single measure in the agricultural set
+EEF - urease inhibitor only,cropland,-27,11,Gu 2023 Fig S4,,,8-100% premium,Gu 2023 Table S2,,,MAYBE,small n
+EEF - dual inhibitor,cropland,-29,12,Gu 2023 Fig S4,,,,,,,MAYBE,small n
+EEF - controlled-release fertiliser,cropland,-26,6,Gu 2023 Fig S4,,,50-1200% premium,Gu 2023 Table S2,,,MAYBE,small n; very wide cost premium
+EEF - coated fertiliser,cropland,-12,4,Gu 2023 Fig S4,,,,,,,NO,n=4 and weak effect
+Fertiliser rate - reduction in N input (overall),cropland,-58,94,Gu 2023 Fig S8,,,$8/acre soil testing + variable rate technology,Gu 2023 Table S2,,,YES,"STRONGEST N2O measure. NOTE: Gu's 'rate' = applying LESS N. Winiwarter's VRT (19-24%) = applying same N more precisely. DO NOT CONFLATE"
+Fertiliser rate - 0-24% cut,cropland,-22,17,Gu 2023 Fig S8,,,$8/acre,Gu 2023 Table S2,,,YES,dose-response: use the tranche matching assumed policy ambition
+Fertiliser rate - 25-49% cut,cropland,-46,34,Gu 2023 Fig S8,,,$8/acre,Gu 2023 Table S2,,,YES,
+Fertiliser rate - 50-74% cut,cropland,-67,29,Gu 2023 Fig S8,,,$8/acre,Gu 2023 Table S2,,,YES,
+Fertiliser rate - 75-100% cut,cropland,-82,14,Gu 2023 Fig S8,,,$8/acre,Gu 2023 Table S2,,,YES,likely compromises yield at this level - check
+Fertiliser timing - split application (overall),cropland,-38,14,Gu 2023 Fig S10,,,qualitative only - extra equipment manpower time,Gu 2023 Table S2,0.211,Cui 2024 (134.4 Gg N-N2O),YES,COST GAP - needs a $/ha figure from wider literature
+Fertiliser timing - 2 splits,cropland,-53,3,Gu 2023 Fig S10,,,,,,,MAYBE,n=3
+Fertiliser timing - 3 splits,cropland,-43,8,Gu 2023 Fig S10,,,,,,,YES,
+Fertiliser timing - 4 splits,cropland,-2,3,Gu 2023 Fig S10,,,,,,,NO,no effect at 4 splits
+Fertiliser placement - deep placement,cropland,-33,3,Gu 2023 Fig S11,,,"saves labour (qualitative, implies negative cost)",Gu 2023 Table S2,0.077,Cui 2024 (48.8 Gg N-N2O),YES,"n=3 only. Cui Fig 4A reports ~-40% from 119 observations - prefer Cui's efficacy"
+Fertiliser type - switch from urea,cropland,-12,4,Gu 2023 Fig S9,,,"urea $596/t; ammonium sulphate $425/t; ammonium phosphate $723/t",Gu 2023 Table S2,,,MAYBE,n=4 and weak effect
+Irrigation - overall,cropland,-45,14,Gu 2023 Fig S13,,,"drip system $2150/acre (range $1800-2500)",Gu 2023 Table S2,0.103,Cui 2024 Fig 7A at Gu adoption rate,YES,"Cui also gives 147.7 Gg N (0.232 Mt) at full adoption in irrigated areas. Capital cost - needs annualising"
+Irrigation - drip,cropland,-49,11,Gu 2023 Fig S13,,,$2150/acre,Gu 2023 Table S2,,,YES,
+Irrigation - reduced,cropland,-31,3,Gu 2023 Fig S13,,,,,,,MAYBE,n=3
+New cultivar - high NUE,cropland,-7,4,Gu 2023 Fig S12,,,infrastructure investment (qualitative),Gu 2023 Table S2,,,NO,n=4 and effect not distinguishable from zero
+Precision farming - full N-efficiency optimisation,cropland,-36 to -40,,Winiwarter 2018 T1,254000-524500,Winiwarter EUR775-1600/tCO2eq,0.3 EUR/kg N applied,Winiwarter 2018 T1,,,YES,"may overlap with rate+type+time+place - decide whether separate measure or the 4R sum"
+Grazing cattle - nitrification inhibitors,grazing,-24 (Winiwarter) / -56.6 (Soares),2164 obs (Soares),Winiwarter 2018 T1; Soares 2023,97700,Winiwarter EUR298/tCO2eq,0.81 EUR/animal,Winiwarter 2018 T1,,,YES,"Soares 95% CI -51.1 to -61.5. Big disagreement with Winiwarter's 24% - investigate. UNEP-FAO livestock+manure 0.32 Mt combined"
+Livestock / manure - shift solid to liquid systems,manure,-50,,Winiwarter 2018 T1,,,no cost given (dash in source),Winiwarter 2018 T1,,,YES,COST GAP - Hou 2015 covers manure chains but gives no costs
+Farmed organic soils - abandonment,cropland,-92,,Winiwarter 2018 T1,57000,Winiwarter EUR174/tCO2eq,600 EUR/ha,Winiwarter 2018 T1,,,YES,need global histosol cropland area
+Organic amendment - overall,cropland,+1,51,Gu 2023 Fig S5,,,qualitative only,Gu 2023 Table S2,,,NO,"INCREASES N2O. Not an N2O measure. Manure +31%, straw -4%, biochar -19%"
+Organic amendment - biochar only,cropland,-19,17,Gu 2023 Fig S5,,,,,,,MAYBE,"only amendment type that reduces N2O. Could be included separately if costed"
+Organic amendment - manure,cropland,+31,18,Gu 2023 Fig S5,,,,,,,NO,INCREASES N2O by 31%
+Legume rotation,cropland,+30,9,Gu 2023 Fig S6,,,negative implementation cost,Gu 2023 Table S2,,,NO,"INCREASES N2O by 30%. Good for leaching/runoff/ammonia, bad for N2O"
+Buffer zone,cropland,no N2O panel,,Gu 2023 Fig S7,,,219-1578 EUR/kg or 291 EUR/ha/yr,Gu 2023 Table S2,,,NO,"no N2O effect measured at all - only leaching and runoff reported"
+No-tillage,cropland,0,34,Gu 2023 Fig S14,,,saves 2/3 fuel and labour vs conventional tillage,Gu 2023 Table S2,,,NO,"ZERO N2O effect with n=34 - well sampled, genuinely no effect. Also raises NH3 by 111%"
+Dietary shift,demand-side,,,,NOT A TECHNOLOGY,,,,0.055-0.181,"Cui 2024 Fig 7A 35.2 Gg N; Sun et al 115; EAT-Lancet 57",EXCLUDE,"no $/tonne exists and none should be constructed. Report separately as the non-technical wedge. This is what makes UNEP-FAO sector totals much larger than Cui's technical-only potentials"

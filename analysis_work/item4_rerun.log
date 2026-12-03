@@ -1,0 +1,49 @@
+[C1] solving Q3 for REACHED-net-zero scenarios only (Q1/Q2 skipped; non-net-zero Q3 not solved -- 200-yr window artifact, see solve_category docstring) ...
+    C1 1/69 solved
+    C1 21/69 solved
+    C1 41/69 solved
+    C1 61/69 solved
+[C1] done in 153s -> /Users/laurenmoody/PycharmProjects/PythonProject/outputs/_approachB_cache/C1.pkl
+[C2] solving Q3 for REACHED-net-zero scenarios only (Q1/Q2 skipped; non-net-zero Q3 not solved -- 200-yr window artifact, see solve_category docstring) ...
+    C2 1/94 solved
+    C2 21/94 solved
+    C2 41/94 solved
+    C2 61/94 solved
+    C2 81/94 solved
+[C2] done in 322s -> /Users/laurenmoody/PycharmProjects/PythonProject/outputs/_approachB_cache/C2.pkl
+[C3] solving Q3 for REACHED-net-zero scenarios only (Q1/Q2 skipped; non-net-zero Q3 not solved -- 200-yr window artifact, see solve_category docstring) ...
+    C3 1/213 solved
+    C3 21/213 solved
+    C3 41/213 solved
+    C3 61/213 solved
+    C3 81/213 solved
+    C3 101/213 solved
+    C3 121/213 solved
+    C3 141/213 solved
+    C3 161/213 solved
+    C3 181/213 solved
+    C3 201/213 solved
+[C3] done in 837s -> /Users/laurenmoody/PycharmProjects/PythonProject/outputs/_approachB_cache/C3.pkl
+[C4] solving Q3 for REACHED-net-zero scenarios only (Q1/Q2 skipped; non-net-zero Q3 not solved -- 200-yr window artifact, see solve_category docstring) ...
+    C4 1/97 solved
+    C4 21/97 solved
+    C4 41/97 solved
+    C4 61/97 solved
+    C4 81/97 solved
+[C4] done in 208s -> /Users/laurenmoody/PycharmProjects/PythonProject/outputs/_approachB_cache/C4.pkl
+[C5] solving Q3 for REACHED-net-zero scenarios only (Q1/Q2 skipped; non-net-zero Q3 not solved -- 200-yr window artifact, see solve_category docstring) ...
+    C5 1/155 solved
+    C5 21/155 solved
+    C5 41/155 solved
+    C5 61/155 solved
+    C5 81/155 solved
+    C5 101/155 solved
+    C5 121/155 solved
+    C5 141/155 solved
+[C5] done in 360s -> /Users/laurenmoody/PycharmProjects/PythonProject/outputs/_approachB_cache/C5.pkl
+
+TOTAL TIME: 1881s
+wrote analysis_work/item4_after_{summarise,q3_per_scenario,co2fe_per_scenario}.csv
+(outputs/approachB_*.csv left untouched -- those are the pre-fix, all-8-category files;
+ outputs/_approachB_cache/{C1..C5}.pkl WAS overwritten with the pin_t0 fix -- pre-fix
+ copies are in analysis_work/item4_before/)

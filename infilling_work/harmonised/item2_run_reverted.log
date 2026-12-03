@@ -1,0 +1,27 @@
+Filling from RCMIP...
+Running FaIR (841 configs x 4 scenarios, historical period only)...
+done
+
+=== CH4 concentration @2019, all three conditions ===
+  raw     : median 1945.927 ppb   vs obs 1866.0  (+4.28%)
+  harm    : median 1959.088 ppb   vs obs 1866.0  (+4.99%)
+  hybrid  : median 1943.135 ppb   vs obs 1866.0  (+4.13%)
+
+=== N2O concentration @2019, all three conditions ===
+  raw     : median 323.452 ppb
+  harm    : median 323.393 ppb
+  hybrid  : median 323.393 ppb
+
+=== CH4 alpha_lifetime (relative to baseline), 2015 vs 2019 ===
+  raw     : 2015=0.6154   2019=0.6352
+  harm    : 2015=0.6154   2019=0.7034
+  hybrid  : 2015=0.6154   2019=0.6349
+
+=== attribution: CH4-emissions channel vs precursor/lifetime channel ===
+  total (harm - raw) @2019:              +13.1249 ppb
+  emissions channel (hybrid - raw):        -2.8119 ppb  (-21.4% of total)
+  precursor/lifetime channel (harm-hybrid):+15.9435 ppb  (121.5% of total)
+  sum check: 13.1316 vs total 13.1249
+  dominant channel: PRECURSOR/LIFETIME
+
+wrote infilling_work/harmonised/item2_ch4_attribution.csv

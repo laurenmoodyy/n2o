@@ -1,0 +1,8 @@
+label,study,study_type,denominator,central,low,high,spread_type,source_location
+All measures below 10 EUR/t CO2-eq,Winiwarter et al. 2018,integrated model,% of global anthropogenic N2O,-6.2,-8.0,-4.3,uncertainty range,p. 6 col 1
+All measures below ~100 EUR/t CO2-eq,Winiwarter et al. 2018,integrated model,% of global anthropogenic N2O,-18.0,-24.1,-11.8,uncertainty range,p. 6 col 1
+Maximum feasible reduction all measures,Winiwarter et al. 2018,integrated model,% of global anthropogenic N2O,-26.0,-35.1,-16.8,uncertainty range,p. 6 col 1
+Technical measures plus dietary change,Oenema et al. 2013 via Winiwarter et al. 2018,integrated model,% of global anthropogenic N2O,-60.0,,,none,p. 10 col 2
+Cropland mitigation potential - spread across bottom-up approaches,Cui et al. 2024,integrated model,% of a sector or cropland total,,-51.0,-30.0,reported range across studies,p. 406 col 2
+Mitigation potential across all assessments,Cui et al. 2024,integrated model,% of a sector or cropland total,,-60.0,-22.0,reported range across studies,p. 410 col 1
+Nitric acid low-hanging-fruit mitigation potential,Melnyk et al. (Oko-Institut / NACAG),sector assessment,% of a sector or cropland total,-63.0,,,none,Summary p. 9

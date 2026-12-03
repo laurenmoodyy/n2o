@@ -1,0 +1,3 @@
+measure,members,sector,cost_low_usd_per_tN2O,cost_high_usd_per_tN2O,cost_source,potential_MtN2O_yr,potential_source,x_start,x_end,R_tCO2_per_tN2O,vs_daccs_current,vs_daccs_scale,vs_beccs_ipcc,vs_biochar,vs_afforestation,below_bands
+Wastewater - process optimisation [Winiwarter 2018 (free co-benefit)],Wastewater - process optimisation,wastewater,0.0,0.0,Winiwarter 2018 (free co-benefit),0.43,UNEP-FAO 2024 (2050),0.0,0.43,339.0,below,below,below,below,below,daccs_current;daccs_scale;beccs_ipcc;biochar;afforestation
+Wastewater - process optimisation [UNEP/FAO 2024],Wastewater - process optimisation,wastewater,5500.0,5500.0,UNEP/FAO 2024,0.43,UNEP-FAO 2024 (2050),0.0,0.43,339.0,below,below,overlaps,below,overlaps,daccs_current;daccs_scale;biochar

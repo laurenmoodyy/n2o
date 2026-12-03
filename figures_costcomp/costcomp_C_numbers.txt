@@ -1,0 +1,47 @@
+costcomp Part C -- measure-level comparison
+Costs decoded to 2024 USD per physical t N2O: x study GWP100 (decoding its own CO2e), EUR->USD at {2017: 1.1297}, GDPDEF to 2024. Rows with no stated price year are NOT deflated (flag '*').
+Break-even = R x P_CDR, 2026 anchor, pooled-median R over (scenario x config), C1-C5 [16-84% in brackets]:
+  2050 DACCS today (large plant)    $ 600/tCO2 -> $  253,224/tN2O [217,125-292,999]
+  2050 DACCS 2050 central           $ 250/tCO2 -> $  105,510/tN2O [90,469-122,083]
+  2050 BECCS central                $ 200/tCO2 -> $   84,408/tN2O [72,375-97,666]
+  2050 ERW central                  $ 150/tCO2 -> $   63,306/tN2O [54,281-73,250]
+  2100 DACCS today (large plant)    $ 600/tCO2 -> $  203,665/tN2O [162,024-243,344]
+  2100 DACCS 2050 central           $ 250/tCO2 -> $   84,860/tN2O [67,510-101,393]
+  2100 BECCS central                $ 200/tCO2 -> $   67,888/tN2O [54,008-81,115]
+  2100 ERW central                  $ 150/tCO2 -> $   50,916/tN2O [40,506-60,836]
+
+Ratio = measure cost / removal break-even (2100, pooled median R). <1: abatement cheaper by 1/ratio.
+measure                                                    2024 $/tN2O |   vs ERW $150  vs DACCS $250  vs DACCS $600
+Adipic + nitric acid, all existing tech (EPA MACC)             0-7,485 |   0.000-0.147    0.000-0.088    0.000-0.037
+Wastewater process optimisation                                      0 |         0.000          0.000          0.000
+Adipic acid: catalytic/thermal reduction                            85 |         0.002          0.001          0.000
+Nitric acid: catalytic reduction / BAT                         211-254 |   0.004-0.005    0.002-0.003    0.001-0.001
+Adipic acid: twin reduction device                               1,691 |         0.033          0.020          0.008
+Adipic + nitric acid, sector range                         2,009-7,535 |   0.039-0.148    0.024-0.089    0.010-0.037
+Variable-rate fertiliser technology (GAINS)               2,114-39,742 |   0.042-0.781    0.025-0.468    0.010-0.195
+Wastewater, sector                                              5,500* |         0.108          0.065          0.027
+Croplands & grasslands, sector                           6,300-49,000* |   0.124-0.962    0.074-0.577    0.031-0.241
+Fluidised-bed combustion modification                            6,765 |         0.133          0.080          0.033
+11-measure cropland package, net (Gu 2023 via GNOA)       7,912-13,815 |   0.155-0.271    0.093-0.163    0.039-0.068
+Livestock diet + housing + manure storage (IMAGE)              17,600* |         0.346          0.207          0.086
+Livestock & manure, sector                              18,000-30,000* |   0.354-0.589    0.212-0.354    0.088-0.147
+Nitrification inhibitors, global deployment             19,110-30,849* |   0.375-0.606    0.225-0.364    0.094-0.151
+Soil/crop management, China MACC                                19,547 |         0.384          0.230          0.096
+Fertiliser optimisation (IMAGE)                                 21,017 |         0.413          0.248          0.103
+Nitrification/urease inhibitors (GAINS)                  21,562-42,702 |   0.423-0.839    0.254-0.503    0.106-0.210
+Enhanced-efficiency fertiliser, US (USDA MACC)                 35,757+ |         0.702          0.421          0.176
+Manure management, China MACC                                   35,757 |         0.702          0.421          0.176
+4R fertilisation, China MACC                                    58,403 |         1.147          0.688          0.287
+Abandon farmed organic soils (GAINS)                            73,566 |         1.445          0.867          0.361
+Grazing management, China MACC                                  93,683 |         1.840          1.104          0.460
+Inhibitors for grazing cattle (GAINS)                          125,992 |         2.474          1.485          0.619
+Precision farming (GAINS)                              327,663-676,465 |  6.435-13.286    3.861-7.971    1.609-3.321
+
+UNCOSTED in the compiled sources (no number invented):
+  Cui et al. 2024, One Earth: all measures -- potentials only (0.7 Tg N2O-N/yr; EEF 24-42%, NI 38%); the paper says cost-benefit analyses 'should be conducted'
+  Grados et al. 2022, ERL: efficiencies only, second-order meta-analysis of 27 meta-analyses (1,119 studies): NI -44.1%, NI+UI -49.4%, controlled release -33.0%, rate optimisation -31.2%, cover crops +36.7%
+  Hou et al. 2015, GCB (abstract only): manure-chain measures; trade-offs (straw cover raises N2O ~100x, injection +26-199%); no costs
+  Soares et al. 2023, NCA: NIs in grazing cut EF 56.6% (51.1-61.5%); the 30-60% fertiliser price markup is a price effect citing IFA 2022, not an abatement cost
+  Winiwarter et al. 2018: solid -> liquid manure shift: cost 'Not given'
+  GNOA 2024: aquaculture, urine separation, silvopasture, biochar/inoculants, diet shift, fossil-combustion N2O (co-benefit of decarbonisation)
+  Davidson & Winiwarter 2023: N-free adipic acid process change

@@ -1,0 +1,20 @@
+test pool: 445
+fold 0 done, 45 scenarios
+fold 1 done, 45 scenarios
+fold 2 done, 45 scenarios
+fold 3 done, 45 scenarios
+fold 4 done, 45 scenarios
+fold 5 done, 44 scenarios
+fold 6 done, 44 scenarios
+fold 7 done, 44 scenarios
+fold 8 done, 44 scenarios
+fold 9 done, 44 scenarios
+
+=== DecomposeCollectionTimeDepRatio, full 10-fold (n=445) ===
+Emissions|HFC|HFC125 {'n': 4005, 'median_abs_rel': np.float64(0.11622873869427411), 'p95_abs_rel': np.float64(11.36452284034264), 'norm_median': np.float64(0.039473810872711144), 'correlation': np.float64(0.8930567452808859), 'species': 'Emissions|HFC|HFC125'}
+Emissions|HFC|HFC134a {'n': 4005, 'median_abs_rel': np.float64(0.2427320797713108), 'p95_abs_rel': np.float64(1.9790635123832545), 'norm_median': np.float64(0.06896364032640843), 'correlation': np.float64(0.8888313942826002), 'species': 'Emissions|HFC|HFC134a'}
+Emissions|HFC|HFC143a {'n': 4005, 'median_abs_rel': np.float64(0.23401962421377137), 'p95_abs_rel': np.float64(0.537832766337562), 'norm_median': np.float64(0.03342004696050447), 'correlation': np.float64(0.9049295355917991), 'species': 'Emissions|HFC|HFC143a'}
+Emissions|HFC|HFC227ea {'n': 4005, 'median_abs_rel': np.float64(0.5430823943651953), 'p95_abs_rel': np.float64(22.14448449842924), 'norm_median': np.float64(0.1308525293911592), 'correlation': np.float64(0.7154086506508357), 'species': 'Emissions|HFC|HFC227ea'}
+Emissions|HFC|HFC23 {'n': 4005, 'median_abs_rel': np.float64(1.191576731333178), 'p95_abs_rel': np.float64(12.657598130144956), 'norm_median': np.float64(0.2356366938518474), 'correlation': np.float64(0.48404030419360095), 'species': 'Emissions|HFC|HFC23'}
+Emissions|HFC|HFC32 {'n': 4005, 'median_abs_rel': np.float64(0.16910021873958742), 'p95_abs_rel': np.float64(0.551695000931149), 'norm_median': np.float64(0.03154288619624441), 'correlation': np.float64(0.9247737579503281), 'species': 'Emissions|HFC|HFC32'}
+Emissions|HFC|HFC43-10 {'n': 4005, 'median_abs_rel': np.float64(0.45903485097668767), 'p95_abs_rel': np.float64(21.92150782302384), 'norm_median': np.float64(0.12805288044494997), 'correlation': np.float64(0.6147533690518111), 'species': 'Emissions|HFC|HFC43-10'}

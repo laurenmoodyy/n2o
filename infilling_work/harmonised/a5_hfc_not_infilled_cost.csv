@@ -1,0 +1,8 @@
+species,usable_scenarios,have_native,missing_falls_back_to_inherited_default
+Emissions|HFC|HFC125,1183,632,551
+Emissions|HFC|HFC134a,1183,632,551
+Emissions|HFC|HFC143a,1183,632,551
+Emissions|HFC|HFC227ea,1183,632,551
+Emissions|HFC|HFC23,1183,448,735
+Emissions|HFC|HFC32,1183,632,551
+Emissions|HFC|HFC43-10,1183,626,557

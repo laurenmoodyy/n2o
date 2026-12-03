@@ -1,0 +1,66 @@
+figure_5_forcing_decomposition -- plotted numbers
+============================================================
+
+Source: postrun/tierC/median.npz, arm=ar6, absolute median forcing per species.
+Window: 2015-2100. Top 9 species by max|value| anywhere in the window, rest summed into 'Other'.
+
+--- 2020 (pooled, all categories) ---
+  CO2                                 +2.1624 W/m2
+  Aerosol-cloud interactions          -0.8923 W/m2
+  CH4                                 +0.8341 W/m2
+  Ozone                               +0.6269 W/m2
+  Aerosol-radiation interactions      -0.2197 W/m2
+  N2O                                 +0.1810 W/m2
+  CFC-12                              +0.1689 W/m2
+  Land use                            -0.1519 W/m2
+  Volcanic                            +0.1277 W/m2
+  Light absorbing particles on snow and ice +0.0982 W/m2
+  Stratospheric water vapour          +0.0851 W/m2
+  CFC-11                              +0.0610 W/m2
+  NET TOTAL                           +3.2207 W/m2
+
+--- 2050 (pooled, all categories) ---
+  CO2                                 +2.7314 W/m2
+  CH4                                 +0.7903 W/m2
+  Ozone                               +0.5003 W/m2
+  Aerosol-cloud interactions          -0.3208 W/m2
+  N2O                                 +0.2423 W/m2
+  Land use                            -0.1563 W/m2
+  CFC-12                              +0.1265 W/m2
+  Aerosol-radiation interactions      -0.0958 W/m2
+  Stratospheric water vapour          +0.0799 W/m2
+  Solar                               +0.0503 W/m2
+  CFC-11                              +0.0395 W/m2
+  Light absorbing particles on snow and ice +0.0285 W/m2
+  NET TOTAL                           +4.1540 W/m2
+
+--- 2075 (pooled, all categories) ---
+  CO2                                 +2.7030 W/m2
+  CH4                                 +0.6304 W/m2
+  Ozone                               +0.3745 W/m2
+  N2O                                 +0.2709 W/m2
+  Aerosol-cloud interactions          -0.1547 W/m2
+  Land use                            -0.1461 W/m2
+  CFC-12                              +0.0990 W/m2
+  Aerosol-radiation interactions      -0.0818 W/m2
+  Stratospheric water vapour          +0.0588 W/m2
+  Solar                               -0.0326 W/m2
+  CFC-11                              +0.0258 W/m2
+  HFC-125                             +0.0189 W/m2
+  NET TOTAL                           +3.8559 W/m2
+
+--- 2100 (pooled, all categories) ---
+  CO2                                 +2.4992 W/m2
+  CH4                                 +0.4989 W/m2
+  Ozone                               +0.3017 W/m2
+  N2O                                 +0.2818 W/m2
+  Land use                            -0.1366 W/m2
+  CFC-12                              +0.0775 W/m2
+  Aerosol-radiation interactions      -0.0677 W/m2
+  Stratospheric water vapour          +0.0435 W/m2
+  Solar                               -0.0221 W/m2
+  Aerosol-cloud interactions          +0.0171 W/m2
+  HFC-125                             +0.0165 W/m2
+  CFC-11                              +0.0165 W/m2
+  NET TOTAL                           +3.5996 W/m2
+

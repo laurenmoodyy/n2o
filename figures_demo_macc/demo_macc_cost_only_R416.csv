@@ -1,0 +1,9 @@
+measure,sector,cost_low_usd_per_tN2O,cost_high_usd_per_tN2O,cost_source,potential,R_tCO2_per_tN2O,vs_daccs_current,vs_daccs_scale,vs_beccs_ipcc,vs_biochar,vs_afforestation,below_bands
+Anaesthetic - reduced application,N2O use,0.0,0.0,Winiwarter 2018 T1,NOT SOURCED,416.0,below,below,below,below,below,daccs_current;daccs_scale;beccs_ipcc;biochar;afforestation
+Anaesthetic - replace with Xe,N2O use,557000.0,3081000.0,Winiwarter EUR1700-9400/tCO2eq,NOT SOURCED,416.0,overlaps,above,above,above,above,
+EEF - nitrification inhibitor only,cropland,16700.0,33100.0,Winiwarter,NOT SOURCED,416.0,below,below,overlaps,overlaps,overlaps,daccs_current;daccs_scale
+Enhanced-efficiency fertilisers - overall,cropland,16700.0,33100.0,Winiwarter EUR51-101/tCO2eq,NOT SOURCED,416.0,below,below,overlaps,overlaps,overlaps,daccs_current;daccs_scale
+Farmed organic soils - abandonment,cropland,57000.0,57000.0,Winiwarter EUR174/tCO2eq,NOT SOURCED,416.0,below,overlaps,overlaps,overlaps,above,daccs_current
+Fluidised bed combustion - modifications,energy,5245.0,5245.0,Winiwarter EUR16/tCO2eq,NOT SOURCED,416.0,below,below,below,below,overlaps,daccs_current;daccs_scale;beccs_ipcc;biochar
+Grazing cattle - nitrification inhibitors,grazing,97700.0,97700.0,Winiwarter EUR298/tCO2eq,NOT SOURCED,416.0,below,overlaps,overlaps,overlaps,above,daccs_current
+Precision farming - full N-efficiency optimisation,cropland,254000.0,524500.0,Winiwarter EUR775-1600/tCO2eq,NOT SOURCED,416.0,overlaps,above,above,above,above,

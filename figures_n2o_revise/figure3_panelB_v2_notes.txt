@@ -1,0 +1,23 @@
+figure3_panelB_v2 -- notes (method detail moved off the figure)
+================================================================
+
+N2O-attributable removal burden = postrun/tierE/{cat}/zeroN2O_nzghg.npz 'removal',
+absolute, median over configs per scenario, then median (line) and 16th-84th
+percentiles (band) across scenarios, from each scenario's net-zero-GHG crossing on.
+Joined by scenario_id. Gated: drawn only where n_active >= max(6, 0.6 x n_reached).
+Genuine Tier E model output across the whole axis. Net GHG anchor = GWP100.
+C1-C5 only -- scope check (expected 0): C6/nzco2=0; C6/nzghg=0; C7/nzco2=0; C7/nzghg=0; C8/nzco2=0; C8/nzghg=0
+n = scenarios in the category that reach net-zero GHG.
+
+y-axis: 0 to 5% above the highest 84th percentile in the plotted window.
+  figure3_revise_nzghg_panelB_v2_legend: x from 2035, y 0-4.97 GtCO2/yr
+  figure3_revise_nzghg_panelB_v2_directlabel: x from 2035, y 0-4.97 GtCO2/yr; direct labels spread apart: C1, C2, C3, C4, C5
+  figure3_revise_nzghg_panelB_v2_crop2100: x from 2100, y 0-4.32 GtCO2/yr; direct labels spread apart: C1, C2, C3, C4, C5
+  figure3_revise_nzghg_panelB_v2_crop2070: x from 2070, y 0-4.97 GtCO2/yr; direct labels spread apart: C1, C2, C3, C4, C5
+
+Line-end medians at 2199.5 (GtCO2/yr):
+  C1 (n=49): 1.607
+  C2 (n=116): 1.618
+  C3 (n=93): 1.670
+  C4 (n=52): 1.821
+  C5 (n=27): 1.909

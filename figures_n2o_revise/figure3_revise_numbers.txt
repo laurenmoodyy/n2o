@@ -1,0 +1,84 @@
+figure3_revise -- plotted numbers
+============================================================
+
+Scope correction: C6, C7 AND C8 all have ZERO scenarios reaching net-zero CO2 or net-zero GHG (confirmed via scenario_metadata.csv and empty Tier E files). This is a C1-C5 figure for both anchors, not C1-C5-plus-C8-excluded-differently.
+
+--- nzghg / to2100 (n=337 scenarios reaching this anchor) ---
+  crossing-year (t0) spread by category:
+    C1: n=49  t0 median=2072.5  range [2050.5, 2099.5]
+    C2: n=116  t0 median=2071.5  range [2051.5, 2099.5]
+    C3: n=93  t0 median=2082.5  range [2070.5, 2097.5]
+    C4: n=52  t0 median=2087.5  range [2070.5, 2098.5]
+    C5: n=27  t0 median=2090.5  range [2080.5, 2099.5]
+  median N2O-attributable removal burden (GtCO2/yr, absolute), by category:
+    C1: 2100=2.611  2200=n/a  (n_reached=49)
+    C2: 2100=2.751  2200=n/a  (n_reached=116)
+    C3: 2100=2.709  2200=n/a  (n_reached=93)
+    C4: 2100=2.521  2200=n/a  (n_reached=52)
+    C5: 2100=1.996  2200=n/a  (n_reached=27)
+
+--- nzghg / to2200 (n=337 scenarios reaching this anchor) ---
+  crossing-year (t0) spread by category:
+    C1: n=49  t0 median=2072.5  range [2050.5, 2099.5]
+    C2: n=116  t0 median=2071.5  range [2051.5, 2099.5]
+    C3: n=93  t0 median=2082.5  range [2070.5, 2097.5]
+    C4: n=52  t0 median=2087.5  range [2070.5, 2098.5]
+    C5: n=27  t0 median=2090.5  range [2080.5, 2099.5]
+  median N2O-attributable removal burden (GtCO2/yr, absolute), by category:
+    C1: 2100=2.611  2200=1.607  (n_reached=49)
+    C2: 2100=2.751  2200=1.618  (n_reached=116)
+    C3: 2100=2.709  2200=1.670  (n_reached=93)
+    C4: 2100=2.521  2200=1.821  (n_reached=52)
+    C5: 2100=1.996  2200=1.909  (n_reached=27)
+
+--- nzco2 / to2100 (n=647 scenarios reaching this anchor) ---
+  crossing-year (t0) spread by category:
+    C1: n=87  t0 median=2052.5  range [2033.5, 2076.5]
+    C2: n=132  t0 median=2058.5  range [2044.5, 2079.5]
+    C3: n=247  t0 median=2070.5  range [2045.5, 2099.5]
+    C4: n=114  t0 median=2079.5  range [2055.5, 2098.5]
+    C5: n=67  t0 median=2088.5  range [2074.5, 2098.5]
+  median N2O-attributable removal burden (GtCO2/yr, absolute), by category:
+    C1: 2100=2.798  2200=n/a  (n_reached=87)
+    C2: 2100=2.726  2200=n/a  (n_reached=132)
+    C3: 2100=3.002  2200=n/a  (n_reached=247)
+    C4: 2100=2.972  2200=n/a  (n_reached=114)
+    C5: 2100=2.816  2200=n/a  (n_reached=67)
+
+--- nzco2 / to2200 (n=647 scenarios reaching this anchor) ---
+  crossing-year (t0) spread by category:
+    C1: n=87  t0 median=2052.5  range [2033.5, 2076.5]
+    C2: n=132  t0 median=2058.5  range [2044.5, 2079.5]
+    C3: n=247  t0 median=2070.5  range [2045.5, 2099.5]
+    C4: n=114  t0 median=2079.5  range [2055.5, 2098.5]
+    C5: n=67  t0 median=2088.5  range [2074.5, 2098.5]
+  median N2O-attributable removal burden (GtCO2/yr, absolute), by category:
+    C1: 2100=2.798  2200=1.598  (n_reached=87)
+    C2: 2100=2.726  2200=1.508  (n_reached=132)
+    C3: 2100=3.002  2200=1.793  (n_reached=247)
+    C4: 2100=2.972  2200=1.864  (n_reached=114)
+    C5: 2100=2.816  2200=1.995  (n_reached=67)
+
+Exploratory extras:
+  1. Cumulative commitment (lollipop): total N2O-attributable CDR 2050-2100, GtCO2:
+category anchor   n     median        p16        p84        p5        p95
+      C1  nzco2  87 143.007523 110.776135 206.271223 64.697380 219.469287
+      C2  nzco2 132 121.547869  97.670297 175.242559 73.299654 197.565503
+      C3  nzco2 247  85.023198  60.470615 125.137094 26.407617 154.160722
+      C4  nzco2 114  57.580123  30.957525  79.831763 11.187383 107.037212
+      C5  nzco2  67  26.134747   6.395379  46.643255  1.587950  67.750707
+      C1  nzghg  49  78.646417  27.072994 146.329548 17.352698 165.706570
+      C2  nzghg 116  75.101126  50.495099 108.854981 24.153988 147.641391
+      C3  nzghg  93  43.791804  27.166491  60.348415 13.343847  68.196481
+      C4  nzghg  52  30.306507   9.749920  41.418408  1.395593  55.297689
+      C5  nzghg  27  15.288178   2.217348  27.224059  0.000000  31.218343
+
+  2. Sorted scenario dot plot: see figure3_revise_extra_sorted_dotplot.png/.pdf
+
+  3. Switch-point curve: per-category R (nzco2, 2100 window):
+category   R_median      R_p16      R_p84
+      C1 401.355667 333.507933 471.630378
+      C2 399.223704 337.099472 465.533851
+      C3 424.830557 359.088298 495.002263
+      C4 430.723006 353.701896 512.945823
+      C5 420.354739 312.411590 523.348721

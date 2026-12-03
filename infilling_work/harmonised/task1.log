@@ -1,0 +1,758 @@
+=== re-running PFC under 10-fold (was full LOO) ===
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.81it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.81it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.10it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.10it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.47it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.47it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.12it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.05it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]
+  Emissions|PFC|CF4: 394 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.48it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.48it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.45it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.45it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.50it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.50it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.52it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.52it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.51it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.50it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.51it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.51it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.43it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.43it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.50it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.50it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.49it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.49it/s]
+  Emissions|PFC|C2F6: 211 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.42it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.42it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.26it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.26it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.28it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.28it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.54it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.54it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.52it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.52it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.45it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.45it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.27it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.27it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.11it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.27it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  4.27it/s]
+  Emissions|PFC|C6F14: 213 scenarios, 10-fold done
+
+=== re-running HFC aggregate-led under 10-fold (was full LOO) ===
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.93it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.93it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.61it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.61it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.53it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.53it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.51it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.51it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.55it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.55it/s]
+  Emissions|HFC|HFC125: 635 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.64it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.64it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.65it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.65it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.66it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.66it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.55it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.55it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.68it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.68it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.55it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.55it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.50it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.50it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
+  Emissions|HFC|HFC134a: 635 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.38it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.38it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.47it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.47it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.27it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.27it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.44it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.44it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.65it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.65it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.66it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.64it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.63it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.61it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.61it/s]
+  Emissions|HFC|HFC143a: 635 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.60it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.60it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.65it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.64it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.57it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.56it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.54it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.54it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.63it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.62it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.37it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.37it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.37it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.37it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.45it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.44it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.48it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.49it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.49it/s]
+  Emissions|HFC|HFC227ea: 635 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.79it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.79it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.93it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.93it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.92it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.92it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.96it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.96it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.95it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.95it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.98it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.98it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.89it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.89it/s]
+  Emissions|HFC|HFC23: 451 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.54it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.54it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.64it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.64it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.69it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.69it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.86it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  2.86it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.09it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.09it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.23it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.23it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.49it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.49it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.39it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.39it/s]
+  Emissions|HFC|HFC32: 635 scenarios, 10-fold done
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.52it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.52it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.56it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.56it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.18it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.18it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.58it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.57it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.60it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.60it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.63it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.63it/s]
+Filling required variables:   0%|          | 0/1 [00:00<?, ?it/s]/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/database_crunchers/quantile_rolling_windows.py:182: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+  wide_db = wide_db.applymap(lambda x: np.nan if isinstance(x, str) else x)
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/pyam/core.py:944: FutureWarning: The behavior of array concatenation with empty entries is deprecated. In a future version, this will no longer exclude empty items when determining the result dtype. To retain the old behavior, exclude the empty entries before the concat operation.
+  self.meta[name] = meta[name].combine_first(self.meta[name])
+/Users/laurenmoody/PycharmProjects/PythonProject/.venv_infilling/lib/python3.12/site-packages/silicone/multiple_infillers/infill_all_required_emissions_for_openscm.py:297: DeprecationWarning: The method `len()` is deprecated and will be removed in future versions. Use `len(df.series)` instead.
+  if infilled:
+Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.68it/s]Filling required variables: 100%|██████████| 1/1 [00:00<00:00,  3.68it/s]
+  Emissions|HFC|HFC43-10: 629 scenarios, 10-fold done
+
+=== TASK 1: single consistent 10-fold table ===
+         lead                species     n  median_abs_rel  p95_abs_rel  norm_median  correlation                                     status
+Emissions|CO2           Emissions|BC  9072          0.1332       1.8404       0.0983       0.8868                       PRODUCTION (adopted)
+Emissions|CO2          Emissions|CH4 11448          0.1160       0.5451       0.0980       0.8597                       PRODUCTION (adopted)
+Emissions|CO2           Emissions|CO  9558          0.0999       0.6271       0.0896       0.8428                       PRODUCTION (adopted)
+Emissions|CO2          Emissions|N2O 11529          0.1156       0.5141       0.0993       0.5330                       PRODUCTION (adopted)
+Emissions|CO2          Emissions|NH3  9333          0.2202       0.7022       0.1850       0.3115                       PRODUCTION (adopted)
+Emissions|CO2          Emissions|NOx  9648          0.0940       0.5301       0.0742       0.8905                       PRODUCTION (adopted)
+Emissions|CO2           Emissions|OC  9648          0.1567       1.4533       0.1346       0.7215                       PRODUCTION (adopted)
+Emissions|CO2     Emissions|PFC|C2F6  1899          0.1090       3.6914       0.0844       0.8446                       PRODUCTION (adopted)
+Emissions|CO2    Emissions|PFC|C6F14  1917          0.1780       2.5602       0.1481       0.5775                       PRODUCTION (adopted)
+Emissions|CO2      Emissions|PFC|CF4  3546          0.0993       1.1953       0.0870       0.9418                       PRODUCTION (adopted)
+Emissions|CO2          Emissions|SF6  9360          0.2452       1.8115       0.1264       0.6480                       PRODUCTION (adopted)
+Emissions|CO2       Emissions|Sulfur 11439          0.1160       0.5111       0.0720       0.9150                       PRODUCTION (adopted)
+Emissions|CO2          Emissions|VOC  9468          0.0858       0.4201       0.0729       0.8033                       PRODUCTION (adopted)
+Emissions|HFC   Emissions|HFC|HFC125  5715          0.2210       6.4587       0.0728       0.8958                       PRODUCTION (adopted)
+Emissions|HFC  Emissions|HFC|HFC134a  5715          0.1645       1.1000       0.0469       0.8957                       PRODUCTION (adopted)
+Emissions|HFC  Emissions|HFC|HFC143a  5715          0.1314       1.6039       0.0662       0.8876                       PRODUCTION (adopted)
+Emissions|HFC Emissions|HFC|HFC227ea  5715          0.3076      17.9153       0.0822       0.7246                       PRODUCTION (adopted)
+Emissions|HFC    Emissions|HFC|HFC23  4059          0.5382       4.0725       0.0292       0.5281     attempted, INHERITED (fails benchmark)
+Emissions|HFC    Emissions|HFC|HFC32  5715          0.3058      24.6171       0.0341       0.8706                       PRODUCTION (adopted)
+Emissions|HFC Emissions|HFC|HFC43-10  5661          0.2258      27.8770       0.0613       0.6654                       PRODUCTION (adopted)
+Emissions|CO2   Emissions|HFC|HFC125  6201          0.5875       4.6948       0.1694       0.7942 reference only -- rejected CO2-led attempt
+Emissions|CO2  Emissions|HFC|HFC134a  6201          0.5191       5.0323       0.2042       0.7371 reference only -- rejected CO2-led attempt
+Emissions|CO2  Emissions|HFC|HFC143a  6201          0.5738       9.1810       0.2425       0.5949 reference only -- rejected CO2-led attempt
+Emissions|CO2 Emissions|HFC|HFC227ea  6201          0.8951      24.8256       0.2988       0.3996 reference only -- rejected CO2-led attempt
+Emissions|CO2    Emissions|HFC|HFC23  4545          0.6639       4.8578       0.0332       0.4670 reference only -- rejected CO2-led attempt
+Emissions|CO2    Emissions|HFC|HFC32  6201          0.4544      47.7659       0.0765       0.7350 reference only -- rejected CO2-led attempt
+Emissions|CO2 Emissions|HFC|HFC43-10  6147          0.7889      13.2896       0.2476       0.3431 reference only -- rejected CO2-led attempt
+
+=== decision check: does the 10-fold PFC/SF6 benchmark still support the same adopt/inherit split? ===
+PFC/SF6 benchmark under 10-fold: median_abs_rel [0.099, 0.245], correlation floor 0.577
+            species  median_abs_rel  p95_abs_rel  norm_median  correlation
+ Emissions|PFC|C2F6          0.1090       3.6914       0.0844       0.8446
+Emissions|PFC|C6F14          0.1780       2.5602       0.1481       0.5775
+  Emissions|PFC|CF4          0.0993       1.1953       0.0870       0.9418
+      Emissions|SF6          0.2452       1.8115       0.1264       0.6480
+  Emissions|HFC|HFC125         median=0.221 corr=0.896  prior=ADOPT    10fold-check=ADOPT    [unchanged]
+  Emissions|HFC|HFC134a        median=0.165 corr=0.896  prior=ADOPT    10fold-check=ADOPT    [unchanged]
+  Emissions|HFC|HFC143a        median=0.131 corr=0.888  prior=ADOPT    10fold-check=ADOPT    [unchanged]
+  Emissions|HFC|HFC227ea       median=0.308 corr=0.725  prior=ADOPT    10fold-check=INHERIT  [CHANGED]
+  Emissions|HFC|HFC23          median=0.538 corr=0.528  prior=INHERIT  10fold-check=INHERIT  [unchanged]
+  Emissions|HFC|HFC32          median=0.306 corr=0.871  prior=ADOPT    10fold-check=INHERIT  [CHANGED]
+  Emissions|HFC|HFC43-10       median=0.226 corr=0.665  prior=ADOPT    10fold-check=ADOPT    [unchanged]

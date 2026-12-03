@@ -1,0 +1,14 @@
+figure_3_stab_timeseries figure_b -- plotted numbers
+============================================================
+
+EXCLUDED_CATEGORIES = ['C8'] (Tier E inversion did not converge).
+Source: postrun/tierE/{CAT}/zeroN2O_nzco2.npz. C6/C7 absent (no net-zero-CO2-anchored arms). Joined by scenario_id within each Tier E file (p0/removal/scenario_ids share index by construction within one file); years-since-t0 uses Tier E's own p0.
+
+Below-floor breach fractions (nzco2 anchor):
+  C1: mean=0.170  n_clean=40/87
+  C2: mean=0.289  n_clean=17/132
+  C3: mean=0.059  n_clean=160/247
+  C4: mean=0.053  n_clean=83/114
+  C5: mean=0.020  n_clean=53/67
+
+Headline evaluation windows marked on B(i): 2100 (dotted line) and the 2280-2299 plateau window (shaded) -- these differ by a factor of ~2.7, see Figure 3 (removal_burden) for the exact numbers.

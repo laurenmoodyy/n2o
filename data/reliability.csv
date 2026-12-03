@@ -1,0 +1,9 @@
+﻿Power Operator,Fuel,Uprates (MWE)*,No. of Projects,New Construction (MWE)*,No. of Projects,Combined Total
+BA,Battery,0.00,0.00,2275.00,5.00,2275.00
+CO,Coal,14.00,1.00,0.00,0.00,14.00
+CA,Gas CC,1613.00,20.00,6143.00,6.00,7756.00
+CT,Gas CT,365.00,13.00,0.00,0.00,365.00
+NU,Nuclear,496.00,4.00,887.00,1.00,1383.00
+WT,Onshore Wind**,0.00,1.00,0.00,0.00,0.00
+,TOTAL (Energy),2488.00,39.00,9305.00,12.00,11793.00
+,TOTAL (UCAP),2108.00,,7253.00,,9361.00

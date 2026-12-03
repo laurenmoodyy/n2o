@@ -1,0 +1,23 @@
+figure1_revise_v6 -- notes (method detail moved off the figure)
+================================================================
+
+Panel A: N2O emissions by AR6 category with 5-95% bands -- median across each
+category's scenarios (Tier B, ar6 arm, config-invariant). Box-whisker at right =
+2099.5 spread (whisker 5-95%, box 25-75%, bar = median), axis cut off at 2100.
+Each line normalised to its category's median 2025.5 level.
+Shared Panel A y-axis: 0 to 170.6 % of 2025 (from C1, C2, C4, C6, C7 only).
+
+Panel B: 50%/90% highest-density regions per category (scipy.stats.gaussian_kde,
+Scott's rule); each egg labelled at its own KDE peak. Both axes: % reduction
+2025.5 -> 2099.5 relative to each scenario's own 2025.5 level; CO2 = FFI + AFOLU,
+not clipped at 100% (net-negative CO2 reads > 100%).
+
+Per variant (Panel A medians at 2099.5 as % of 2025; Panel B peak positions):
+  _v6_C1C4C7: C1 66.3%; C4 60.8%; C7 107.5% | peaks C1 (35, 106); C4 (42, 104); C7 (-6, -40) | LABEL_OFFSET_V5 used: C1, C4
+  _v6_C2C4C7: C2 59.3%; C4 60.8%; C7 107.5% | peaks C2 (45, 139); C4 (42, 104); C7 (-6, -40) | LABEL_OFFSET_V5 used: none
+  _v6_C2C4C6: C2 59.3%; C4 60.8%; C6 76.2% | peaks C2 (45, 139); C4 (42, 104); C6 (34, 65) | LABEL_OFFSET_V5 used: none
+  _v6_C4C6C7: C4 60.8%; C6 76.2%; C7 107.5% | peaks C4 (42, 104); C6 (34, 65); C7 (-6, -40) | LABEL_OFFSET_V5 used: none
+  _v6_C1C4C6: C1 66.3%; C4 60.8%; C6 76.2% | peaks C1 (35, 106); C4 (42, 104); C6 (34, 65) | LABEL_OFFSET_V5 used: C1, C4
+
+C1 sits above C2 and C4 at 2100 (absolute 6.95 vs 6.53 / 6.74 Mt N2O/yr):
+non-monotonic with ambition. Real feature of the data; not reordered.

@@ -1,0 +1,64 @@
+costcomp Part A -- Harmsen 2019 N2O MACC shape (SSP2-compatible sheets)
+Costs in 2024 USD per tonne N2O (GDPDEF x1.4011 from 2010 USD).
+Tabulation step: $20/tC-eq = $2,277/tN2O -- nothing between $0 and this is resolved.
+
+=== 2050
+ceiling 54.91% at $455,497/tN2O; 15.37% at $0; first priced level $2,277
+  coverage   marginal cost $/tN2O
+    10.0%                0
+    20.0%            1,913
+    30.0%            6,304
+    40.0%           17,672
+    50.0%           88,165
+    54.9%          455,497
+  coverage available below threshold (absolute / share of ceiling):
+    <= $      100: 15.37% (28.0% of ceiling)  [read at tabulated $0; next level gives 20.88%]
+    <= $    1,000: 15.37% (28.0% of ceiling)  [read at tabulated $0; next level gives 20.88%]
+    <= $   10,000: 32.29% (58.8% of ceiling)  [read at tabulated $9,110; next level gives 32.31%]
+    <= $  100,000: 51.09% (93.1% of ceiling)  [read at tabulated $97,932; next level gives 51.09%]
+  near-vertical spans (>1 decade of cost per pp, 0.1 pp windows):
+    32.2% -> 32.3%   MC $6,816 -> $9,754
+    40.8% -> 40.9%   MC $18,216 -> $25,297
+    51.1% -> 51.2%   MC $95,019 -> $121,598
+    51.4% -> 51.5%   MC $179,025 -> $391,479
+  steepest 0.1pp window at 51.40%: 3.4 decades/pp
+  coverage by source (pp of six-source baseline) at native $/tC-eq 2010 levels 0 / 60 / 1200 / 3600 / 4000:
+    adip acid  share  7.3%:   2.86 /  7.30 /  7.30 /  7.30 /  7.30
+    fertilizer share 34.2%:   0.00 /  4.98 / 13.70 / 13.95 / 16.09
+    manure     share 40.6%:   7.73 /  7.73 / 15.00 / 15.00 / 16.29
+    nitr acid  share 11.7%:   3.84 / 11.24 / 11.24 / 11.24 / 11.24
+    sewage     share  3.3%:   0.11 /  0.12 /  1.56 /  1.56 /  1.56
+    transport  share  2.9%:   0.83 /  0.89 /  2.42 /  2.42 /  2.42
+  last  5 pp below ceiling start at $88,010; carry 31% of the log-cost escalation
+  last 10 pp below ceiling start at $66,539; carry 36% of the log-cost escalation
+  last 20 pp below ceiling start at $13,665; carry 66% of the log-cost escalation
+
+=== 2100
+ceiling 65.31% at $455,497/tN2O; 14.86% at $0; first priced level $2,277
+  coverage   marginal cost $/tN2O
+    10.0%                0
+    20.0%            1,807
+    30.0%            6,427
+    40.0%           16,732
+    50.0%           82,137
+    60.0%          422,921
+    65.3%          455,497
+  coverage available below threshold (absolute / share of ceiling):
+    <= $      100: 14.86% (22.7% of ceiling)  [read at tabulated $0; next level gives 21.34%]
+    <= $    1,000: 14.86% (22.7% of ceiling)  [read at tabulated $0; next level gives 21.34%]
+    <= $   10,000: 31.55% (48.3% of ceiling)  [read at tabulated $9,110; next level gives 31.57%]
+    <= $  100,000: 57.43% (87.9% of ceiling)  [read at tabulated $97,932; next level gives 57.43%]
+  near-vertical spans (>1 decade of cost per pp, 0.1 pp windows):
+    31.5% -> 31.6%   MC $6,823 -> $11,404
+    43.6% -> 43.7%   MC $19,029 -> $28,248
+  steepest 0.1pp window at 31.50%: 2.2 decades/pp
+  coverage by source (pp of six-source baseline) at native $/tC-eq 2010 levels 0 / 60 / 1200 / 3600 / 4000:
+    adip acid  share  5.4%:   2.41 /  5.38 /  5.38 /  5.38 /  5.38
+    fertilizer share 35.1%:   0.00 /  7.16 / 18.62 / 19.08 / 22.46
+    manure     share 41.5%:   6.65 /  6.65 / 17.83 / 17.83 / 21.73
+    nitr acid  share 11.7%:   4.66 / 11.15 / 11.15 / 11.15 / 11.15
+    sewage     share  3.1%:   0.27 /  0.29 /  1.96 /  1.96 /  1.96
+    transport  share  3.2%:   0.87 /  0.91 /  2.63 /  2.63 /  2.63
+  last  5 pp below ceiling start at $424,969; carry 1% of the log-cost escalation
+  last 10 pp below ceiling start at $87,924; carry 31% of the log-cost escalation
+  last 20 pp below ceiling start at $46,617; carry 43% of the log-cost escalation

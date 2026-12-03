@@ -1,0 +1,18 @@
+figure_2_percentile -- plotted numbers
+============================================================
+
+Pool: 1174 scenarios x 841 configs (post-exclusion, merged).
+Evaluation windows: Panel A/B continuous 2015-2200; Panel B band-discrepancy and Panel C both at 2100 (Tier A eval year).
+
+Panel B band discrepancy at 2100, pct05/pct95 vs ar6:
+  pct05: across-scenarios(TierB) median=+0.0424 K [16=+0.0158, 84=+0.0632]
+        pooled(TierA)         median=+0.0411 K [16=+0.0152, 84=+0.0669]
+        difference: median=+0.0013 K, p16=+0.0006 K, p84=-0.0037 K
+
+  pct95: across-scenarios(TierB) median=-0.0295 K [16=-0.0552, 84=-0.0106]
+        pooled(TierA)         median=-0.0293 K [16=-0.0569, 84=-0.0101]
+        difference: median=-0.0002 K, p16=+0.0017 K, p84=-0.0005 K
+
+Panel-C regressions:
+  mode=range: slope=-0.00424 K/K  95% CI [-0.00464, -0.00384]  R2=0.2680  n=1174
+  mode=total: slope=+0.00788 K/K  95% CI [+0.00639, +0.00938]  R2=0.0840  n=1174
